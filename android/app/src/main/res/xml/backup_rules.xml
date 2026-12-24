@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="file" path="data/" />
+    <include domain="file" path="backup/latest.json" />
+    <include domain="file" path="docs/" />
+</full-backup-content>
