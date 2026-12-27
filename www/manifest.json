@@ -1,15 +1,15 @@
 {
  "id": "/matkonim/",
- "name": "מתכונים לכולם",
- "short_name": "מתכונים לכולם",
+ "name": "מתכונים",
+ "short_name": "מתכונים",
  "description": "מתכונים חדשים כל יום. הכול נשמר בטלפון",
  "lang": "he",
  "dir": "rtl",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#FBF8F5",
- "theme_color": "#C2410C",
+ "background_color": "#F6FAF7",
+ "theme_color": "#15803D",
  "icons": [
   {
    "src": "icon-192.png",

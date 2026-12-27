@@ -1,6 +1,6 @@
 {
   "appId": "io.github.nadavbenmenan.matkonim",
-  "appName": "מתכונים לכולם",
+  "appName": "מתכונים",
   "webDir": "www",
   "android": {
     "allowMixedContent": false
