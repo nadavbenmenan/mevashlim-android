@@ -1,7 +1,7 @@
 name: בניית האפליקציה
 on:
   push:
-    branches: [main]
+    branches: [open]
   workflow_dispatch:
 permissions: {contents: write}
 jobs:
@@ -26,13 +26,13 @@ jobs:
       - name: בנייה
         working-directory: android
         run: chmod +x gradlew && ./gradlew assembleRelease --no-daemon
-      - run: cp android/app/build/outputs/apk/release/app-release.apk mevashlim.apk
+      - run: cp android/app/build/outputs/apk/release/app-release.apk matkonim.apk
       - name: קובץ ההתקנה, לפי מספר הגרסה
         env: {GH_TOKEN: '${{ github.token }}'}
         run: |
-          v=v$(grep -oP 'versionCode \K\d+' android/app/build.gradle)
-          gh release view "$v" >/dev/null 2>&1 || gh release create "$v" --target "$GITHUB_SHA" --title "$v" --notes ""
-          gh release upload "$v" mevashlim.apk --clobber
+          v=open-v$(grep -oP 'versionCode \K\d+' android/app/build.gradle)
+          gh release view "$v" >/dev/null 2>&1 || gh release create "$v" --target "$GITHUB_SHA" --title "$v" --notes "" --latest=false
+          gh release upload "$v" matkonim.apk --clobber
       - uses: actions/upload-artifact@v4
         continue-on-error: true
-        with: {name: mevashlim-apk, path: mevashlim.apk, retention-days: 3}
+        with: {name: matkonim-apk, path: matkonim.apk, retention-days: 3}

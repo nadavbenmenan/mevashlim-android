@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">מה מבשלים</string>
-    <string name="title_activity_main">מה מבשלים</string>
-    <string name="package_name">io.github.nadavbenmenan.mevashlim</string>
-    <string name="custom_url_scheme">io.github.nadavbenmenan.mevashlim</string>
+    <string name="app_name">מתכונים לכולם</string>
+    <string name="title_activity_main">מתכונים לכולם</string>
+    <string name="package_name">io.github.nadavbenmenan.matkonim</string>
+    <string name="custom_url_scheme">io.github.nadavbenmenan.matkonim</string>
 </resources>

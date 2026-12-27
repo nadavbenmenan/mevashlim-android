@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#C2410C">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<title>מה מבשלים</title>
+<title>מתכונים לכולם</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -17,7 +17,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800&display=swap">
 <style>
-/* ---------- צבעים ומידות (אפיון, סעיף 4) ---------- */
 :root{--accent:#C2410C;--bg:#FBF8F5;--card:#fff;--ink:#1C1917;--mute:#6B625C;--line:#E7DED6;--soft:#FFF1E8;--bad:#DC2626;--ok:#166534;
   --z:1;--nav-h:76px;--r:18px;--sh:0 2px 10px rgba(60,30,10,.08);--onacc:#fff;--st:max(var(--safe-area-inset-top, 0px), env(safe-area-inset-top, 0px));--sb:env(safe-area-inset-bottom, 0px)}
 [data-theme=dark]{--accent:#FB923C;--bg:#14110F;--card:#1F1A17;--ink:#F2EDE8;--mute:#A8A29E;--line:#2E2722;--soft:#2A1E16;--ok:#4ADE80;--bad:#F87171;--sh:0 2px 10px rgba(0,0,0,.35);--onacc:#1C1917;color-scheme:dark}
@@ -63,7 +62,6 @@ html.has-timer main.screen{padding-top:calc(var(--st) + 48px)}
 .field{margin:10px 0}
 .field>label{display:block;font-size:13px;color:var(--mute);margin-bottom:5px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-/* ---------- סרגל תחתון ---------- */
 #nav{position:fixed;bottom:0;left:0;right:0;z-index:20;background:var(--card);border-top:1px solid var(--line);padding:6px 0 calc(6px + var(--sb))}
 #navs{display:flex;overflow-x:auto;scrollbar-width:none;justify-content:space-between;padding-inline:4px;scroll-snap-type:x proximity}
 #navs::-webkit-scrollbar{display:none}
@@ -76,7 +74,6 @@ html.has-timer main.screen{padding-top:calc(var(--st) + 48px)}
 #navs.more-r{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 34px),transparent)}
 #navs.more-l.more-r{-webkit-mask-image:linear-gradient(to right,transparent,#000 34px,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(to right,transparent,#000 34px,#000 calc(100% - 34px),transparent)}
 #fab{position:fixed;left:16px;bottom:calc(var(--nav-h) + 16px + var(--sb));z-index:15;width:56px;height:56px;border-radius:18px;border:0;background:var(--accent);color:var(--onacc);font-size:28px;line-height:1;box-shadow:0 6px 18px rgba(60,20,0,.3)}
-/* ---------- ראש מסך ---------- */
 .hello{display:flex;align-items:center;gap:8px;margin:2px 0 10px}
 .hello .tb{flex:1;min-width:0}
 .hello h1{margin:0;font-size:24px;font-weight:700;line-height:1.15}
@@ -91,7 +88,6 @@ html.has-timer main.screen{padding-top:calc(var(--st) + 48px)}
 .flag{display:flex;gap:8px;align-items:center;background:var(--soft);border-radius:14px;padding:11px 13px;margin:6px 0 10px;font-size:14px;line-height:1.45}
 .flag span{flex:1}
 .flag button{border:0;background:none;padding:6px;font-weight:600;color:var(--accent)}
-/* ---------- שורות וכרטיסים קטנים ---------- */
 .row-h{display:flex;align-items:center;justify-content:space-between;width:100%;border:0;background:none;padding:12px 0 7px;font-size:15px;text-align:right}
 .row-h b{font-weight:700}
 .row-h span{color:var(--mute);font-size:13.5px}
@@ -133,7 +129,6 @@ html.has-timer main.screen{padding-top:calc(var(--st) + 48px)}
 .lrow .stars{font-size:11px;letter-spacing:-1px}
 .lrow.sel{outline:2px solid var(--accent)}
 .lrow input{pointer-events:none}
-/* ---------- קטגוריות ---------- */
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .tile{position:relative;aspect-ratio:1;border-radius:18px;overflow:hidden;border:0;padding:0;text-align:right;color:#fff;box-shadow:var(--sh)}
 .tile .pic{position:absolute;inset:0;display:block;background:linear-gradient(150deg,hsl(var(--h) 45% 52%),hsl(var(--h) 50% 28%))!important}
@@ -147,7 +142,6 @@ html.has-timer main.screen{padding-top:calc(var(--st) + 48px)}
 .tile.hid{opacity:.5}
 .back{border:0;background:none;color:var(--accent);font-weight:600;padding:8px 0;display:block}
 .filt button[data-act]{background:var(--soft);border-color:transparent;color:var(--accent);font-weight:600}
-/* ---------- חלונות ---------- */
 dialog{border:0;padding:0;border-radius:20px;background:var(--card);color:var(--ink);width:min(94vw,440px);max-height:88vh;box-shadow:0 10px 40px rgba(0,0,0,.3);overflow-y:auto}
 dialog::backdrop{background:rgba(20,10,5,.5)}
 dialog.full{position:fixed;inset:0;width:auto;height:auto;max-width:none;max-height:none;border-radius:0;margin:0;background:var(--bg)}
@@ -177,7 +171,6 @@ html.has-timer dialog.full .dlg-head{padding-top:calc(var(--st) + 46px)}
 .big{font-size:56px;font-weight:700;font-variant-numeric:tabular-nums;text-align:center;margin:8px 0}
 #dlg-timer.ringing .big{color:var(--bad);animation:pulse 1s infinite}
 @keyframes pulse{50%{opacity:.4}}
-/* ---------- טינדר ---------- */
 #dlg-deck{overflow:hidden}
 .topcats{display:flex;gap:16px;overflow-x:auto;scrollbar-width:none;white-space:nowrap;flex:1;padding:4px 2px}
 .topcats::-webkit-scrollbar{display:none}
@@ -216,7 +209,6 @@ html.has-timer dialog.full .dlg-head{padding-top:calc(var(--st) + 46px)}
 #dk-why .note{margin:0 0 6px}
 .dk-empty{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--mute);border:2px dashed var(--line);border-radius:22px;line-height:1.7}
 .dk-empty b{display:block;font-size:20px;color:var(--ink)}
-/* ---------- דף מתכון ---------- */
 #dlg-rec{padding-bottom:calc(76px + var(--sb))}
 #rp-body{padding:0 14px 20px;max-width:760px;margin-inline:auto}
 #rp-body>.pic{height:240px;border-radius:20px;font-size:92px}
@@ -250,7 +242,6 @@ html.has-timer dialog.full .dlg-head{padding-top:calc(var(--st) + 46px)}
 .rp-foot .go{background:#166534;color:#fff;padding-inline:16px}.rp-foot .go i{color:#fff}
 .rp-foot .on{color:var(--accent);font-weight:600}
 a.src{color:var(--accent);font-weight:600;text-decoration:none}
-/* ---------- מצב בישול ---------- */
 #dlg-cook[open]{display:flex;flex-direction:column;overflow:hidden}
 #ck-w{flex:1;min-height:0;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}
 #ck-w::-webkit-scrollbar{display:none}
@@ -264,7 +255,6 @@ a.src{color:var(--accent);font-weight:600;text-decoration:none}
 #ck-i{color:var(--mute);font-variant-numeric:tabular-nums}
 .ck-nav{display:flex;gap:10px;padding:10px 14px calc(12px + var(--sb))}
 .ck-nav .btn{flex:1;height:64px;font-size:18px;font-weight:600}
-/* ---------- תכנון וקניות ---------- */
 .pad{padding:0 14px calc(24px + var(--sb));max-width:760px;margin-inline:auto}
 .day{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:14px;box-shadow:var(--sh);padding:8px 12px;margin:0 0 7px;width:100%;border:0;text-align:right;min-height:64px}
 .day .d{width:62px;flex:none;font-weight:600;font-size:14px}.day .d small{display:block;color:var(--mute);font-weight:400}
@@ -281,7 +271,6 @@ a.src{color:var(--accent);font-weight:600;text-decoration:none}
 .shp label span{flex:1}.shp label small{color:var(--mute);max-width:42%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .shp label.x span{text-decoration:line-through;color:var(--mute)}
 .addl{display:flex;gap:8px;margin:12px 0}.addl input{flex:1}
-/* ---------- מקורות, סוכן, סטטיסטיקה ---------- */
 .it{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
 .it .b{flex:1;min-width:0;border:0;background:none;text-align:right;padding:0}
 .it .t{display:block;font-weight:600;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -291,7 +280,6 @@ a.src{color:var(--accent);font-weight:600;text-decoration:none}
 .sub-h{font-size:13px;font-weight:600;color:var(--mute);margin:12px 0 4px}
 .kv{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;font-size:14px;line-height:1.45}
 .kv span:nth-child(odd){color:var(--mute)}
-/* ---------- הגדרות ---------- */
 .more-row{display:flex;align-items:center;gap:12px;width:100%;text-align:right;border:0;background:var(--card);border-radius:14px;padding:13px 12px;margin:0 0 7px;box-shadow:var(--sh)}
 .more-row .i{font-size:21px;width:30px;text-align:center}.more-row .b{flex:1;min-width:0}
 .more-row .t{display:block;font-weight:600}.more-row .s{display:block;font-size:12.5px;color:var(--mute);margin-top:2px}
@@ -304,14 +292,12 @@ a.src{color:var(--accent);font-weight:600;text-decoration:none}
 .navrow{display:flex;gap:6px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}.navrow span{flex:1}.navrow .btn{min-width:42px;padding:6px}
 .sws{display:flex;gap:10px}.sws button{width:40px;height:40px;border-radius:50%;border:3px solid var(--card);box-shadow:0 0 0 1px var(--line)}.sws button.on{box-shadow:0 0 0 3px var(--ink)}
 .starsel{display:flex;justify-content:center;gap:4px;direction:rtl}.starsel button{border:0;background:none;font-size:40px;line-height:1;padding:4px;color:var(--line)}.starsel button.on{color:#F59E0B}
-/* ---------- פתיחה ראשונה ---------- */
 #o-body{min-height:100%;display:flex;flex-direction:column;padding:calc(var(--st) + 24px) 20px calc(20px + var(--sb));max-width:520px;margin-inline:auto}
 #o-body .mid{flex:1;display:flex;flex-direction:column;justify-content:center}
 #o-body h2{font-size:24px;padding:0;margin:0 0 6px}
 .dots{display:flex;gap:6px;justify-content:center;margin-bottom:10px}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--accent);width:22px;border-radius:5px}
 #selbar{position:fixed;inset-inline:10px;bottom:calc(var(--nav-h) + 12px + var(--sb));z-index:16;background:#292018;color:#fff;border-radius:16px;padding:8px 14px;display:flex;align-items:center;gap:6px;box-shadow:0 6px 20px #0005}
 #selbar b{flex:1}#selbar button{border:0;background:none;color:#fff;font-size:20px;min-width:44px;height:44px}
-/* ---------- מחשב: לשוניות מימין, תוכן באמצע, קניות והשבוע משמאל ---------- */
 #dock{position:fixed;top:0;bottom:0;left:0;width:340px;overflow-y:auto;background:var(--card);border-right:1px solid var(--line);padding:20px 16px 30px;z-index:19}
 #dock h2{font-size:17px;margin:0 0 8px}#dock .day{box-shadow:none;background:var(--bg)}
 html.desk body{padding-bottom:30px}
@@ -359,16 +345,6 @@ html.desk #dlg-rec .rp-foot{position:sticky}html.desk #dlg-rec{padding-bottom:0}
   <input id="bk-q" class="q" type="search" autocomplete="off" placeholder="מה מתחשק לך להכין?" aria-label="חיפוש בספר">
   <div class="chips" id="bk-chips" aria-label="סטטוס"></div><div id="bk-list"></div>
 </main>
-<!-- ===== מקורות ===== -->
-<main class="screen" id="scr-src" hidden>
-  <div class="hello"><div class="tb"><h1>מקורות</h1><small id="sr-sub"></small></div><button type="button" class="hbtn" id="sr-edit" aria-label="עריכה">✏️</button></div>
-  <div id="sr-body"></div>
-</main>
-<!-- ===== סוכן ===== -->
-<main class="screen" id="scr-agent" hidden>
-  <div class="hello"><div class="tb"><h1>הסוכן</h1><small id="ag-sub"></small></div><button type="button" class="hbtn txt primary" id="ag-run">▶ ריצה רגילה</button></div>
-  <div id="ag-body"></div>
-</main>
 <!-- ===== סטטיסטיקה ===== -->
 <main class="screen" id="scr-prefs" hidden>
   <button class="back" type="button" id="pf-back">‹ הגדרות</button>
@@ -383,8 +359,6 @@ html.desk #dlg-rec .rp-foot{position:sticky}html.desk #dlg-rec{padding-bottom:0}
   <button type="button" data-scr="rec" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5.6"/><circle cx="12" cy="12" r="2.8"/><path d="M2.2 4v4.2a1.5 1.5 0 0 0 3 0V4M3.7 4v16M21 20V4c-1.6.8-2.4 3-2.4 6.2 0 1.6.8 2.5 2.4 2.7"/></svg>מתכונים</button>
   <button type="button" data-scr="cats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="7.2" height="7.2" rx="2.2"/><rect x="13.3" y="3.5" width="7.2" height="7.2" rx="2.2"/><rect x="3.5" y="13.3" width="7.2" height="7.2" rx="2.2"/><rect x="13.3" y="13.3" width="7.2" height="7.2" rx="2.2"/></svg>קטגוריות</button>
   <button type="button" data-scr="book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 3 4.8v13.4c4-.3 7 .2 9 1.8 2-1.600 5-2.100 9-1.800V4.800c-4-.3-7 .2-9 1.700zM12 6.500V20"/></svg>הספר שלי</button>
-  <button type="button" data-scr="src"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.500 12h17M12 3.500c2.500 2.600 3.500 5.400 3.500 8.500s-1 5.900-3.500 8.500c-2.500-2.600-3.500-5.400-3.500-8.500s1-5.900 3.500-8.500z"/></svg>מקורות</button>
-  <button type="button" data-scr="agent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.500" y="8" width="15" height="11" rx="3"/><path d="M12 8V4.500M9 13h.01M15 13h.01M9.500 16.500h5M2.500 13v2M21.500 13v2"/><circle cx="12" cy="4" r="1"/></svg>סוכן</button>
   <button type="button" data-scr="prefs" data-gear="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>הגדרות</button>
 </div></nav>
 <button id="fab" type="button" aria-label="הוספה">+</button>
@@ -406,27 +380,21 @@ html.desk #dlg-rec .rp-foot{position:sticky}html.desk #dlg-rec{padding-bottom:0}
   <div class="btns col"><button class="btn primary" id="tmr-next" type="button"></button></div>
   <div class="btns"><button class="btn del" id="tmr-cancel" type="button">ביטול הטיימר</button><button class="btn" id="tmr-plus" type="button">+1 דקה</button><button class="btn" id="tmr-close" type="button">סגירה</button></div></div></dialog>
 <dialog id="dlg-onboard" class="full" aria-label="התחלה"><div id="o-body"></div></dialog>
-<script>window.LOCAL_APP = 1; window.APP_BUILD = 5;</script>
+<script>window.LOCAL_APP = 1; window.APP_BUILD = 1;</script>
 <script src="core.js"></script>
 <script>
 'use strict';
-/* =====================================================================
-   מה מבשלים: סוכן Claude מוצא מתכונים בכל לילה (מאגר פרטי mevashlim-data), ואני מחליט בהחלקה.
-   הלשוניות: מתכונים, קטגוריות, הספר שלי, מקורות, סוכן, הגדרות.
-   כל החישובים ב-ליבה.js (ל.xxx). כאן רק תצוגה, אירועים ושמירה. אין כאן שום נתון אישי.
-   ===================================================================== */
 const ל = window.ליבה;
 const NATIVE = !!window.Capacitor?.isNativePlatform?.();
 if(NATIVE) document.documentElement.classList.add('native');
 const LOCAL = NATIVE && !!window.LOCAL_APP;
-const APP_NAME = 'מה מבשלים', APP_ID = 'mevashlim';
-const SITE = 'https://nadavbenmenan.github.io/mevashlim/', APK_URL = SITE + 'mevashlim.apk?v=1';
+const APP_NAME = 'מתכונים לכולם', APP_ID = 'mevashlim';
+const SITE = 'https://nadavbenmenan.github.io/matkonim/', APK_URL = SITE + 'matkonim.apk?v=1';
 const NPhone = NATIVE ? window.Capacitor.Plugins.Phone : null;
 const NAlarm = NATIVE ? window.Capacitor.Plugins.Alarm : null, NLN = NATIVE ? window.Capacitor.Plugins.LocalNotifications : null;
 const DESK_MQ = !NATIVE && window.matchMedia ? matchMedia('(min-width:1100px)') : null;
 let DESK = false;
 
-/* ---------- עזר ---------- */
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const nowIso = () => new Date().toISOString();
@@ -450,13 +418,12 @@ const openUrl = u => { if(!/^https?:\/\//i.test(u || '')) return; if(NATIVE) NPh
 async function copyText(t, msg){ try{ await navigator.clipboard.writeText(t); }catch(e){ const a = document.createElement('textarea'); a.value = t; topLayer().appendChild(a); a.select(); document.execCommand('copy'); a.remove(); } toast(msg || '✓ הועתק'); }
 const whatsapp = t => openUrl('https://wa.me/?text=' + encodeURIComponent(t));
 
-/* ---------- עותק של כל הנתונים בקובץ בטלפון (נכנס לגיבוי של גוגל). האסימון לא נכנס ---------- */
-const PFX = 'בישול.', TOK_KEY = PFX + 'אסימון', CFG_KEY = PFX + 'config';
+const PFX = 'בישול.', CFG_KEY = PFX + 'config';
 let mirrorReady = !LOCAL || !!localStorage.getItem(CFG_KEY), mirrorT = null;
 let NEW_USER = !store(PFX + 'הוכנס');
 function mirrorData(){
   const o = {};
-  for(let i = 0; i < localStorage.length; i++){ const k = localStorage.key(i); if(k.startsWith(PFX) && k !== TOK_KEY) o[k] = localStorage.getItem(k); }
+  for(let i = 0; i < localStorage.length; i++){ const k = localStorage.key(i); if(k.startsWith(PFX)) o[k] = localStorage.getItem(k); }
   return o;
 }
 const mirrorText = () => JSON.stringify({app: APP_ID, v: 1, at: nowIso(), data: mirrorData()});
@@ -473,7 +440,6 @@ if(LOCAL){
   }).catch(() => { mirrorReady = true; });
 }
 
-/* ---------- הודעות וחלונות ---------- */
 let toastTimer = null;
 const topLayer = () => { const d = [...document.querySelectorAll('dialog[open]')]; return d[d.length - 1] || document.body; };
 function toast(text, opts){
@@ -488,7 +454,6 @@ function toast(text, opts){
   topLayer().appendChild(t);
   toastTimer = setTimeout(() => t.remove(), opts.ms || (opts.undo ? 7000 : 5000));
 }
-/** שאלה בחלון של האפליקציה. fields: [{label, value, ph, req, num, type, area}] ← מערך ערכים, בלי שדות ← true. ביטול ← null */
 function ask(title, fields, o){
   fields = fields || []; o = o || {};
   return new Promise(res => {
@@ -514,7 +479,6 @@ function ask(title, fields, o){
 }
 const sure = (msg, ok, o) => ask(msg, [], Object.assign({ok: ok || 'מחיקה', danger: !ok || /מחיקה|ניתוק|שחזור/.test(ok)}, o)).then(v => !!v);
 const buzz = p => { if(ל.pref(D.config, 'haptic') !== false) navigator.vibrate?.(p); };
-/** לחיצה ארוכה: 450ms בלי תזוזה של יותר מ-10px. הלחיצה הרגילה שאחריה לא נספרת */
 function onHold(root, sel, fn){
   let t = null, held = false, x = 0, y = 0;
   root.addEventListener('pointerdown', e => { held = false; clearTimeout(t); const el = e.target.closest(sel); if(!el || e.button) return; x = e.clientX; y = e.clientY;
@@ -538,7 +502,6 @@ function onHold(root, sel, fn){
 }
 document.addEventListener('close', () => setTimeout(renderTimers), true);
 function closeTop(d){ const ev = new Event('cancel', {cancelable: true}); if(d.dispatchEvent(ev)) d.close(); }
-/** תפריט מלמטה. items: [[טקסט עם אמוג'י, פעולה]]. o: {sub, top (html), onTop} */
 function sheet(title, items, o){
   o = o || {}; items = items.filter(Boolean);
   $('ks-title').textContent = title;
@@ -570,25 +533,16 @@ if(!NATIVE){
   addEventListener('popstate', () => { if(backExit || location.hash) return; history.pushState({g: 1}, ''); onBack(); });
 }
 
-/* =====================================================================
-   נתונים. כל קובץ של הטלפון: {v: 1, items: [...]}, ומיזוג לפי updatedAt (ל.mergeById).
-   הטלפון כותב: ספר, החלטות, מהטלפון, תכנון, קניות, פרופיל. הסוכן כותב: מתכונים, סוכן, מקורות. טיימרים: רק בטלפון.
-   ===================================================================== */
 const FILES = {book: 'ספר', decs: 'החלטות', notes: 'מהטלפון', plan: 'תכנון', shop: 'קניות', timers: 'טיימרים'};
 const D = {file: {}, config: storeJson(CFG_KEY, null) || {}};
 for(const k in FILES) D.file[k] = {v: 1, items: ל.mergeById(storeJson(PFX + FILES[k], null)?.items, null)};
 let PROF = ל.profileClean(storeJson(PFX + 'פרופיל', null));
 let REC = ל.recipesClean(storeJson(PFX + 'מתכונים', null)) || {items: [], run: null};
-/** מי משתמש במכשיר הזה: תיקייה משלו במאגר (אנשים/<מזהה>). מי שהיה מחובר לפני גרסה 2 הוא p1 */
-let PID = store(PFX + 'אדם') || '';
-if(!PID && !NEW_USER && store(TOK_KEY)) store(PFX + 'אדם', PID = 'p1');
-let AGENT = ל.agentClean(storeJson(PFX + 'סוכן', null), PID), SRC = ל.sourcesClean(storeJson(PFX + 'מקורות', null));
+const AGENT = ל.agentClean(null);
 ל.setAppCfg(AGENT.app);
 const pref = k => ל.pref(D.config, k);
 const BOOK = () => D.file.book.items, DECS = () => D.file.decs.items, NOTES = () => D.file.notes.items, PLAN = () => D.file.plan.items, SHOP = () => D.file.shop.items;
-/** הכול מחושב פעם אחת לכל שינוי: {recs, byId, o (הקשר לליבה), items} */
 let _c = null;
-/** מתכונים ותיקים: קבצים של "ספרייה" במאגר, נשמרים ב-IndexedDB (גדולים מדי ל-localStorage) */
 const LIBS = {};
 function allRecs(){ const l = Object.values(LIBS); if(!l.length) return REC.items; const m = new Map(); for(const x of l.flat()) m.set(x.id, x); for(const x of REC.items) m.set(x.id, x); return [...m.values()]; }
 function C(){
@@ -598,12 +552,10 @@ function C(){
   o.small = ל.smallSources(recs);
   return _c = {recs, byId, o, items: ל.catItems(recs, DECS(), o)};
 }
-/** מתכון לפי מזהה של מתכון או של רשומה בספר: {r, b, score, why, missing, act, cls} */
 function item(id){
   if(!id) return null; const c = C(), x = c.items.find(y => y.b ? y.b.id === id || y.b.recipeId === id : y.r.id === id); if(x) return x;
   const r = c.byId.get(id); return r ? Object.assign({r, b: null, act: ל.decisionOf(DECS(), id)?.act || '', cls: ''}, ל.matchScore(r, PROF, c.o.learn)) : null;
 }
-/** הסינון לפי אתר. אתר שיש בו פחות מ-5 מתכונים נמצא תחת "אחר" */
 const srcNow = () => { const s = D.config.srcFilter || ''; return s && C().o.small.has(s) ? ל.OTHER_SRC : s; };
 const deck = o => ל.deckView(C().recs, DECS(), Object.assign({}, C().o, {source: srcNow(), from: D.config.fromFilter || '', prep: D.config.prepMax || 0, when: D.config.whenFilter || 'all', quick: D.config.quick || [], sort: D.config.sort || 'ai'}, o));
 function persist(name){ store(PFX + FILES[name], JSON.stringify(D.file[name])); }
@@ -616,20 +568,18 @@ function saveItems(name, recs){
 const saveNote = rec => saveItems('notes', [Object.assign({deleted: false, at: nowIso()}, rec)]);
 function saveConfig(c, quiet){ D.config = Object.assign({}, D.config, c); store(CFG_KEY, JSON.stringify(D.config)); if(!quiet){ applyTheme(); changed(); } }
 const waiting = () => ל.deckView(C().recs, DECS(), Object.assign({}, C().o, {cat: 'all'}));
-/** שינוי בהעדפות: הרשימה מתעדכנת מיד בטלפון, בלי הסוכן, והודעה אומרת מה השתנה */
 let PD = null, pdT = null;
 function prefDiff(o){ if(!PD) PD = waiting(); clearTimeout(pdT); setTimeout(() => toast('⏳ מעדכן את המתכונים…', {ms: 5000})); pdT = setTimeout(() => { const d = ל.listDiff(PD, waiting()); PD = null; toast('✓ ' + [o?.msg, d.text || (o?.msg ? '' : 'אין שינוי ברשימה')].filter(Boolean).join('. '), o?.undo ? {undo: o.undo, ms: 6000} : {ms: 4000}); }, 600); }
 function saveProf(p, quiet, o){ if(!quiet && !NEW_USER && Object.keys(p).some(k => !['name', 'w', 'serves'].includes(k))) prefDiff(o); PROF = ל.profileClean(Object.assign({}, PROF, p, {updatedAt: nowIso()})); store(PFX + 'פרופיל', JSON.stringify(PROF)); _c = null; if(!quiet) changed(); syncSoon(); }
 function changed(){ _c = null; renderAll(); if(NATIVE) nativeSchedule(); }
 
-/* ---------- תמונות מהטלפון: נשמרות בדפדפן של האפליקציה (IndexedDB), ועולות למאגר הפרטי כשמחוברים ---------- */
 const idb = new Promise(res => { try{ const q = indexedDB.open('mevashlim', 1); q.onupgradeneeded = () => q.result.createObjectStore('pics'); q.onsuccess = () => res(q.result); q.onerror = () => res(null); }catch(e){ res(null); } });
 const picDb = async (mode, f) => { const db = await idb; if(!db) return null; return new Promise(res => { const q = f(db.transaction('pics', mode).objectStore('pics')); q.onsuccess = () => res(q.result); q.onerror = () => res(null); }); };
 const picCache = new Map();
 async function picLoad(path){
   if(picCache.has(path)) return picCache.get(path);
   let d = await picDb('readonly', s => s.get(path));
-  if(!d && tokenOk()){ try{ const r = await gh('GET', path); if(r.status === 200 && r.data?.content){ d = 'data:image/jpeg;base64,' + r.data.content.replace(/\s/g, ''); picDb('readwrite', s => s.put(d, path)); } }catch(e){} }
+  if(!d && /^תמונות\/מתכונים\/[\w.-]+\.jpg$/.test(path)){ try{ const r = await fetch(SITE + 'pics/' + path.split('/').pop()); if(r.ok){ const b = await r.blob(); d = await new Promise((res, rej) => { const f = new FileReader(); f.onload = () => res(f.result); f.onerror = rej; f.readAsDataURL(b); }); picDb('readwrite', s => s.put(d, path)); } }catch(e){} }
   if(d) picCache.set(path, d); return d || null;
 }
 async function picFail(img){ const p = img.dataset.loc; img.onerror = () => img.remove(); const d = p && await picLoad(p); if(d) img.src = d; else img.remove(); }
@@ -641,24 +591,19 @@ function shrinkImage(file, max){
 }
 async function picSave(file){
   const d = await shrinkImage(file, 1200), path = `תמונות/${uid()}.jpg`; picCache.set(path, d); await picDb('readwrite', s => s.put(d, path));
-  store(PFX + 'תמונות לשליחה', JSON.stringify([...storeJson(PFX + 'תמונות לשליחה', []), path])); syncSoon(); return path;
+  return path;
 }
 const HUES = {main: 18, side: 42, salad: 120, soup: 28, bake: 36, dessert: 335, breakfast: 48, snack: 30, sauce: 8, other: 210};
 const hueOf = s => { let h = 0; for(const c of String(s)) h = (h * 31 + c.codePointAt(0)) % 360; return h; };
-/** תמונה, ומתחתיה תמיד האמוג'י של המנה (אם התמונה לא נטענת) */
 function pic(r, inner, eager){
-  const u = r.img || '', loc = /^https?:/.test(u) || !u ? r.pic || '' : u, known = loc && picCache.get(loc);   // קישור שפג (אינסטגרם): picFail עובר לעותק שבמאגר
+  const u = r.img || '', loc = /^https?:/.test(u) || !u ? r.pic || '' : u, known = loc && picCache.get(loc);   // קישור שפג (אינסטגרם): picFail עובר לעותק השמור
   return `<span class="pic" style="--h:${HUES[(r.type || [])[0]] ?? 24}">${ל.dishEmoji(r)}${u || loc ? `<img${loc ? ` data-loc="${esc(loc)}"` : ''} src="${esc(known || (/^https?:/.test(u) ? u : 'data:,'))}" alt="" draggable="false"${eager ? '' : ' loading="lazy"'} referrerpolicy="no-referrer" onerror="picFail(this)">` : ''}${r.ill ? '<span class="ill">להמחשה</span>' : ''}${inner || ''}</span>`;
 }
 const pc = s => `<span class="pc" style="background:${ל.matchColor(s)}" aria-label="התאמה ${s} אחוז">${s}</span>`;
-/** הציון (לפי המשקלים שלי). לא מוצג עד שהסוכן נתן ציון */
 const pt = x => x.pts ? `<span class="pt" aria-label="ציון ${x.pts}">★ ${x.pts}</span>` : '';
 const hid = k => ל.appCfg().hide.includes(k);
 const metaLine = r => [!hid('time') && r.total && '⏱ ' + ל.about(r, 'total', ל.durText(r.total)), !hid('level') && ל.levelName(r.level)].filter(Boolean).join(' · ');
 
-/* =====================================================================
-   החלטות: כל פעולה נכנסת לערימת "הקודם" (עד 3000), והביטול מחזיר גם את הספר ואת התכנון
-   ===================================================================== */
 const UNDO_KEY = PFX + 'ביטול';
 let UNDO = storeJson(UNDO_KEY, []);
 function decideRec(id, a, extra){
@@ -672,7 +617,6 @@ function undoLast(){
   saveItems('decs', [ל.undoRec(u)]); return u;
 }
 const undoToast = msg => toast(msg, {undo: () => { const u = undoLast(); if(u) toast('↩ בוטל'); if($('dlg-rec').open) renderRec(); }});
-/** ✓: רשומה חדשה בספר (עותק של השם והתמונה), ישר ובלי שאלות */
 function takeRec(id, status){
   const x = item(id); if(!x) return null; if(x.b) return x.b;
   const b = ל.newBook({recipeId: x.r.id, title: ל.titleOf(x.r), img: x.r.img, status: status || 'try'}); saveItems('book', [b]); decideRec(x.r.id, 'try', {u: {bookId: b.id}}); return b;
@@ -687,9 +631,6 @@ function delBook(ids){
   toast(bs.length === 1 ? '🗑 נמחק מהספר' : `🗑 ${bs.length} נמחקו`, {undo: back});
 }
 
-/* =====================================================================
-   מתכונים: הבית
-   ===================================================================== */
 const miniHtml = x => `<button type="button" class="mini" data-rid="${esc(x.r.id)}" draggable="${DESK}">${pic(x.r, '')}${pc(x.score)}${pt(x)}${x.act === 'save' ? '<span class="sv" aria-label="שמור">🔖</span>' : ''}<span class="t" dir="auto">${esc(ל.titleOf(x.r))}</span><span class="c">${esc(metaLine(x.r))}</span></button>`;
 let recQ = '';
 const NEAR = '<div class="note">לא מצאנו בדיוק. הנה הכי קרוב:</div>';
@@ -697,11 +638,9 @@ const prepSheet = (now, set) => sheet('זמן עבודה', [0, ...ל.PREPS].map(
 function renderRecs(){
   const c = C(), name = PROF.name || '', all = ל.deckView(c.recs, DECS(), Object.assign({}, c.o, {cat: 'all'}));
   $('rc-h').textContent = ל.greeting(ל.localParts(Date.now(), ל.TZ_IL).h) + (name ? ' ' + name : '');
-  $('rc-sub').textContent = all.length ? (all.length === 1 ? 'מתכון אחד מחכה' : all.length + ' מתכונים מחכים') : 'אין מתכונים חדשים. הסוכן ירוץ שוב בלילה';
-  const nt = ל.appCfg().notice, q = ל.openQuestions(AGENT, NOTES());
-  $('rc-flags').innerHTML = (nt && store(PFX + 'הודעה.נסגרה') !== nt ? `<div class="flag"><span dir="auto">${esc(nt)}</span><button type="button" data-nt aria-label="סגירה">✕</button></div>` : '')
-    + (q.length ? `<div class="flag"><span>🤖 ${q.length === 1 ? 'לסוכן יש שאלה' : `לסוכן יש ${q.length} שאלות`}</span><button type="button" data-goq>לענות ›</button></div>` : '');
-  const un = unread(); if(un.length) $('rc-flags').innerHTML += `<div class="flag"><span>💬 ${un.length === 1 ? 'הסוכן ענה לך' : `${un.length} תשובות חדשות מהסוכן`}</span><button type="button" data-goq>לקריאה ›</button></div>`;
+  $('rc-sub').textContent = all.length ? (all.length === 1 ? 'מתכון אחד מחכה' : all.length + ' מתכונים מחכים') : 'אין מתכונים חדשים. מחר יגיעו עוד';
+  const nt = ל.appCfg().notice;
+  $('rc-flags').innerHTML = (nt && store(PFX + 'הודעה.נסגרה') !== nt ? `<div class="flag"><span dir="auto">${esc(nt)}</span><button type="button" data-nt aria-label="סגירה">✕</button></div>` : '');
   const ff = D.config.fromFilter || '', pm = D.config.prepMax || 0, nf = k => k ? all.filter(x => ל.fromOf(x.r) === k).length : all.length, fr = ל.FROM.filter(f => f.k !== 'mine' || ff === 'mine');
   $('rc-from').hidden = !ff && !fr.every(f => nf(f.k)); $('rc-from').innerHTML = [{k: '', ic: '', name: 'הכול'}, ...fr].map(f => `<button type="button" data-from="${f.k}" aria-pressed="${f.k === ff}" class="${f.k === ff ? 'on' : ''}">${f.ic} ${f.name} <small>${nf(f.k)}</small></button>`).join('');
   const src = ל.sourceCounts(c.recs, DECS(), Object.assign({}, c.o, {from: ff})), sf = srcNow(), wf = D.config.whenFilter || 'all';
@@ -714,7 +653,7 @@ function renderRecs(){
   const rows = ל.homeRows(c.recs, DECS(), Object.assign({}, c.o, {source: sf, from: ff, prep: pm, when: wf, q: recQ, quick: qk, sort: so}));
   $('rc-body').innerHTML = (rows[0]?.near ? NEAR : '') + (rows.map(w => `<button type="button" class="row-h${w.cls ? ' cls' : ''}" data-deck="${w.key}"><b>${w.ic} ${esc(w.name)}</b><span>${w.list.length} ›</span></button>
     <div class="strip">${w.list.slice(0, 20).map(miniHtml).join('')}${w.list.length > 20 ? `<button type="button" class="mini more" data-deck="${w.key}">עוד ${w.list.length - 20} ›</button>` : ''}</div>`).join('')
-    || `<div class="empty">${recQ || sf || ff || !none ? 'לא נמצא מתכון' : c.recs.length ? '🎉 עברת על הכול' : tokenOk() ? 'הסוכן ירוץ בלילה. אפשר גם להריץ עכשיו: סוכן ← ▶' : 'עוד אין מתכונים. מחברים את הסוכן בהגדרות, או מוסיפים מתכון עם +'}</div>`);
+    || `<div class="empty">${recQ || sf || ff || !none ? 'לא נמצא מתכון' : c.recs.length ? '🎉 עברת על הכול' : SYNC_ERR ? `${SYNC_ERR}. המתכונים יירדו כשיהיה חיבור` : 'מוריד את המתכונים…'}</div>`);
 }
 $('rc-q').oninput = () => { recQ = $('rc-q').value; renderRecs(); };
 $('rc-find').onclick = () => { const h = $('rc-q').hidden; $('rc-q').hidden = !h; if(h) $('rc-q').focus(); else{ recQ = $('rc-q').value = ''; renderRecs(); } };
@@ -726,9 +665,8 @@ $('scr-rec').addEventListener('click', e => {
   const fb = t.closest('[data-from]'); if(fb) return saveConfig({fromFilter: fb.dataset.from, srcFilter: ''}); if(t.closest('[data-prep]')) return prepSheet(D.config.prepMax || 0, m => saveConfig({prepMax: m}));
   if(t.closest('[data-sort]')) return sheet('מיון', ל.DECK_SORTS.map(([k, n]) => [(k === (D.config.sort || 'ai') ? '✓ ' : '• ') + n, () => saveConfig({sort: k})]));
   if(d) return openDeck(d.dataset.deck); if(m) return openRec(m.dataset.rid);
-  if(t.closest('[data-nt]')){ store(PFX + 'הודעה.נסגרה', ל.appCfg().notice); return renderRecs(); } if(t.closest('[data-goq]')) return show('agent');
+  if(t.closest('[data-nt]')){ store(PFX + 'הודעה.נסגרה', ל.appCfg().notice); return renderRecs(); }
 });
-/** התפריט של מתכון (לחיצה ארוכה, או ⋮ בדף) */
 function recMenu(id, inPage){
   const x = item(id); if(!x) return; const r = x.r, b = x.b, re = () => { if($('dlg-rec').open) renderRec(); };
   const text = () => ל.recipeText(inPage ? scaledRec(r) : r);
@@ -741,9 +679,6 @@ function recMenu(id, inPage){
 }
 for(const s of ['scr-rec', 'scr-cats', 'scr-book']) onHold($(s), '[data-rid]', el => recMenu(el.dataset.rid));
 
-/* =====================================================================
-   טינדר
-   ===================================================================== */
 const DK = {cat: 'all', front: null};
 function deckList(){ const l = deck({cat: DK.cat}), i = DK.front ? l.findIndex(x => x.r.id === DK.front) : -1; if(i > 0) l.unshift(l.splice(i, 1)[0]); return l; }
 function openDeck(cat){ DK.cat = cat; DK.front = null; $('dk-why').hidden = true; if(!$('dlg-deck').open) $('dlg-deck').showModal(); renderDeck(); $('dk-cats').querySelector('.on')?.scrollIntoView({inline: 'center', block: 'nearest'}); }
@@ -754,7 +689,7 @@ function cardHtml(x, back){
     <div class="in"><div class="top"><div class="tt" dir="auto">${esc(ל.titleOf(r))}</div><div class="pct" style="color:${ל.matchColor(x.score)}">${x.score}%</div></div><div class="mt">${pt(x)} ${ל.popOf(r) === 'hot' ? '🔥 ' : ''}${esc(mt)}</div>
     ${x.why.length || x.missing.length ? `<ul class="why">${x.why.map(w => `<li class="y">${esc(w)}</li>`).join('')}${x.missing.map(w => `<li class="n">${esc(w)}</li>`).join('')}</ul>` : ''}
     ${fav.length && !hid('ingredients') ? `<div class="ings">${fav.map(i => ל.inPantry(PROF.pantry, i.name) ? `<span class="y">✓ ${esc(ל.ingName(i.name))}</span>` : `<span>✗ ${esc(ל.ingName(i.name))}</span>`).join('')}</div>` : ''}
-    <div class="ft" dir="rtl">${[x.r.via === 'muse' && '📲 ממיוז', !hid('source') && r.source && esc(r.source), r.foundAt && 'נמצא ' + ל.timeAgo(r.foundAt, Date.now()), r.lang === 'en' ? '🌐 תורגם' : '🇮🇱 עברית'].filter(Boolean).join(' · ')}</div></div></div>`;
+    <div class="ft" dir="rtl">${[!hid('source') && r.source && esc(r.source), r.foundAt && 'נמצא ' + ל.timeAgo(r.foundAt, Date.now()), r.lang === 'en' ? '🌐 תורגם' : '🇮🇱 עברית'].filter(Boolean).join(' · ')}</div></div></div>`;
 }
 function renderDeck(){
   if(!$('dlg-deck').open) return;
@@ -764,13 +699,12 @@ function renderDeck(){
   $('dk-src').innerHTML += ל.QUICK.filter(k => (D.config.quick || []).includes(k.k)).map(k => `<button type="button" data-qx="${k.k}" aria-label="ביטול הסינון ${k.name}">${k.ic} ${k.name} ✕</button> `).join('');
   $('dk-src').innerHTML += (ff ? `<button type="button" data-xf="fromFilter" aria-label="ביטול הסינון ${ff.name}">${ff.ic} ${ff.name} ✕</button> ` : '') + (pm ? `<button type="button" data-xf="prepMax" aria-label="ביטול הסינון לפי זמן עבודה">⏱ עד ${pm} דק׳ עבודה ✕</button>` : '');
   const l = deckList();
-  $('dk-area').innerHTML = l.length ? (l[1] ? cardHtml(l[1], true) : '') + cardHtml(l[0]) : '<div class="dk-empty"><div><b>🎉 עברת על הכול</b>הסוכן מביא חדשים בלילה</div></div>';
+  $('dk-area').innerHTML = l.length ? (l[1] ? cardHtml(l[1], true) : '') + cardHtml(l[0]) : '<div class="dk-empty"><div><b>🎉 עברת על הכול</b>חדשים מגיעים כל יום</div></div>';
   document.querySelectorAll('.tacts button').forEach(b => b.disabled = b.dataset.dk === 'undo' ? !UNDO.length : !l.length);
   const top = $('dk-area').querySelector('.tcard:not(.back)'); if(top) bindDrag(top, l[0].r.id);
 }
 $('dk-cats').onclick = e => { const b = e.target.closest('[data-dc]'); if(!b) return; DK.cat = b.dataset.dc; DK.front = null; if(DK.cat === 'all' || ל.catInfo('type', DK.cat)) saveConfig({deckCat: DK.cat}, true); renderDeck(); };
 $('dk-src').onclick = e => { const b = e.target.closest('button'), q = b?.dataset.qx; if(b?.dataset.xf) return saveConfig({[b.dataset.xf]: ''}); if(b) saveConfig(q ? {quick: D.config.quick.filter(x => x !== q)} : {srcFilter: ''}); };
-/** גרירה: ימינה = לנסות, שמאלה = לא, למעלה = שמירה. נגיעה בלי תנועה = דף המתכון */
 function bindDrag(el, id){
   let x0 = 0, y0 = 0, dx = 0, dy = 0, drag = false; const st = c => el.querySelector('.stamp.' + c).style;
   const paint = () => { const W = el.offsetWidth || 300; el.style.transform = `translate(${dx}px,${dy}px) rotate(${dx / 22}deg)`;
@@ -800,7 +734,6 @@ function deckBtn(k){
   $('dk-why').hidden = true; const u = undoLast(); if(!u) return; DK.front = u.id;
   if(!deck({cat: DK.cat}).some(x => x.r.id === u.id)){ const t = item(u.id); DK.cat = t?.act === 'save' ? 'saved' : t?.cls || 'all'; } renderDeck(); toast('↩ ' + (ל.ACTS[u.act]?.name || '') + ': בוטל', {ms: 1800});
 }
-/** אחרי ✕: סיבה בלחיצה אחת, לא חובה. נעלם לבד אחרי 7 שניות */
 let whyT = null;
 function whyAsk(id){
   const box = $('dk-why'); clearTimeout(whyT); whyT = setTimeout(() => { box.hidden = true; }, 7000);
@@ -813,9 +746,6 @@ function whyAsk(id){
     box.innerHTML = `<div class="note">איזה מצרך?</div><div class="chips wrap">${ings.map(n => `<button type="button" data-ing="${esc(n)}">${ל.ingEmoji(n)} ${esc(n)}</button>`).join('')}</div>`; };
 }
 
-/* =====================================================================
-   דף מתכון. הסימונים והכמות נשמרים כל עוד האפליקציה פתוחה, ומתאפסים במתכון אחר
-   ===================================================================== */
 const RP = {id: null, f: 1, checks: new Set()};
 function scaledRec(r, f = RP.f){ return Object.assign({}, r, {ingredients: ל.dropEmptySubs(ל.scaleQty(r.ingredients, 1, f)), steps: ל.dropEmptySubs(r.steps), serves: r.serves ? Math.round(r.serves * f * 10) / 10 : 0}); }
 function openRec(id){ const x = item(id); if(!x) return toast('המתכון כבר לא כאן', {err: true}); const k = x.b?.id || x.r.id; if(RP.id !== k){ RP.id = k; RP.f = 1; RP.checks = new Set(); }
@@ -823,12 +753,11 @@ function openRec(id){ const x = item(id); if(!x) return toast('המתכון כב
 const timerBtns = (s, i) => ל.stepTimers(s).map(t => `<button type="button" class="tmb" data-tm="${t.min}" data-step="${i}">⏱ ${esc(ל.durText(t.min))}</button>`).join('');
 const madeLine = m => `${ל.dm(m.at)} · ${'⭐'.repeat(m.stars)}${m.note ? ' · ' + m.note : ''}`;
 function setFav(id){ const b = bookGet(id); if(b) saveItems('book', [Object.assign({}, b, {fav: !b.fav})]); }
-/** הציון של הסוכן, ולידו (במתכון שבספר) הציון שלי והלב */
 function rateHtml(x){
   const b = x.b, a = x.r.ai, pop = ל.popText(x.r); if(!b && !x.pts && !pop) return '';
   return `<div class="card rate">${b ? `<div class="rh"><b>הציון שלי</b><button type="button" class="fv" data-a="fav" aria-pressed="${!!b.fav}" aria-label="מועדף">${b.fav ? '❤️' : '🤍'}</button></div><div class="rn" role="radiogroup" aria-label="הציון שלי, 1 עד 10">${Array.from({length: 10}, (_, i) => `<button type="button" role="radio" aria-checked="${b.rate === i + 1}" data-rt="${i + 1}" class="${b.rate === i + 1 ? 'on' : ''}">${i + 1}</button>`).join('')}</div>` : ''}
     ${pop ? `<div class="ai">${ל.popOf(x.r) === 'hot' ? '🔥 פופולרי' : '🌙 פחות פופולרי'} · ${esc(pop)}</div>` : x.pts ? '<div class="ai">אין נתוני פופולריות, ולכן הציון נמוך יותר</div>' : ''}
-    ${x.pts ? `<div class="ai">${pt(x)}<b>ציון</b> · ${PROF.w.pop >= 8 ? 'בעיקר לפי פופולריות' : 'לפי המשקלים שלך'}</div><div class="ai"><b>מה הסוכן חושב</b>${a.why ? ' · ' + esc(a.why) : ''}<div class="note" style="margin:4px 0 0">${ל.CRITERIA.filter(c => a[c.k]).map(c => `${c.ic} ${c.name} ${a[c.k]}`).join(' · ')}</div></div>` : b ? '<div class="note">הסוכן ייתן ציון בריצה הבאה</div>' : ''}</div>`;
+    ${x.pts ? `<div class="ai">${pt(x)}<b>ציון</b> · ${PROF.w.pop >= 8 ? 'בעיקר לפי פופולריות' : 'לפי המשקלים שלך'}</div><div class="ai"><b>בקצרה</b>${a.why ? ' · ' + esc(a.why) : ''}<div class="note" style="margin:4px 0 0">${ל.CRITERIA.filter(c => a[c.k]).map(c => `${c.ic} ${c.name} ${a[c.k]}`).join(' · ')}</div></div>` : ''}</div>`;
 }
 const catTags = r => [...r.type.map(k => ['type', k]), ['cuisine', r.cuisine], ['main', r.main], ...r.occasion.map(k => ['occasion', k]), ...r.diet.map(k => ['diet', k])].map(([a, k]) => ל.catInfo(a, k)).filter(c => c && c.key !== 'other').map(c => `<span class="tag">${c.ic} ${esc(c.name)}</span>`).join('');
 function renderRec(){
@@ -839,7 +768,7 @@ function renderRec(){
   const top = $('dlg-rec').scrollTop;
   $('rp-body').innerHTML = `${pic(r, '', true)}
     <div class="rp-t"><h1 dir="auto">${esc(ל.titleOf(r))}</h1>${pc(x.score)}</div>
-    ${r.lang === 'en' ? '<span class="tag">🌐 תורגם מאנגלית</span>' : r.lang === 'he' && !b?.ingredients?.length ? '<span class="tag">🇮🇱 במקור בעברית</span>' : ''}${r.via === 'muse' ? '<span class="tag">📲 ממיוז</span>' : ''}${r.checked === false ? '<span class="tag w">⚠️ לא אומת בדף המקור</span>' : ''}
+    ${r.lang === 'en' ? '<span class="tag">🌐 תורגם מאנגלית</span>' : r.lang === 'he' && !b?.ingredients?.length ? '<span class="tag">🇮🇱 במקור בעברית</span>' : ''}${r.checked === false ? '<span class="tag w">⚠️ לא אומת בדף המקור</span>' : ''}
     ${r.agentNote ? `<div class="note" dir="auto">🤖 ${esc(r.agentNote)}</div>` : ''}
     <div class="acts3"><button type="button" class="btn" data-a="shop">🛒 הוסף לסל</button><button type="button" class="btn" data-a="wa">📤 וואטסאפ</button>${stepsAll.length ? '<button type="button" class="btn primary" data-a="cook">👨‍🍳 מצב בישול</button>' : ''}</div>
     <div class="facts">${fact('⏱', src.prep && ל.about(src, 'prep', ל.durText(src.prep)), 'הכנה')}${fact('⏲', src.total && ל.about(src, 'total', ל.durText(src.total)), 'כולל')}${fact('🍽', ל.about(src, 'serves', r.serves), 'מנות')}${fact('📶', ל.levelName(src.level), 'קושי')}${fact(ל.KOSHER_ICONS[src.kosher] || '', ל.kosherName(src.kosher), 'כשרות')}</div>
@@ -854,7 +783,7 @@ function renderRec(){
     ${!ל.blank(b?.notes) ? `<h3>הערות</h3><div class="note" dir="auto" style="font-size:15px;color:inherit">${esc(b.notes)}</div>` : ''}
     ${made.length ? `<h3>הכנתי</h3>${made.map(m => `<div class="note">${esc(madeLine(m))}</div>`).join('')}` : ''}
     ${src.url ? `<p><a class="src" href="${esc(src.url)}" data-a="src">🔗 המתכון המקורי${src.source ? ': ' + esc(src.source) : ''}</a>${src.postedAt ? `<span class="note"> · ${ל.dm(src.postedAt)}</span>` : ''}</p>` : src.source ? `<div class="note">מקור: ${esc(src.source)}</div>` : ''}
-    ${src.ill && src.imgBy ? `<div class="note">📷 תמונה להמחשה: ${esc(src.imgBy)}</div>` : ''}${(src.est || []).length ? '<div class="note">"כ-" = הערכה של הסוכן. במקור זה לא כתוב</div>' : ''}
+    ${src.ill && src.imgBy ? `<div class="note">📷 תמונה להמחשה: ${esc(src.imgBy)}</div>` : ''}${(src.est || []).length ? '<div class="note">"כ-" = הערכה. במקור זה לא כתוב</div>' : ''}
     ${b ? '<div class="btns"><button type="button" class="btn del" data-a="del">🗑 מחיקת המתכון</button></div>' : ''}`;
   const f = (k, ic, t, c) => `<button type="button" data-a="${k}" class="${c || ''}"><i>${ic}</i>${t}</button>`;
   $('rp-foot').innerHTML = (src.url ? f('src', '🔗', 'מקור') : '') + f('shop', '🛒', 'לקניות') + (stepsAll.length ? f('cook', '👨‍🍳', 'בישול') : '') + (b ? f('day', '📅', 'ליום') + f('made', '✓', 'הכנתי', 'go') : f('save', '🔖', x.act === 'save' ? 'שמור' : 'שמירה', x.act === 'save' ? 'on' : '') + f('no', '✕', 'לא') + f('yes', '✓', 'לספר', 'go'));
@@ -880,11 +809,10 @@ $('dlg-rec').addEventListener('click', e => {
 $('dlg-rec').addEventListener('change', e => { const c = e.target.closest('[data-ck]'); if(!c) return; const i = +c.dataset.ck; c.checked ? RP.checks.add(i) : RP.checks.delete(i); c.closest('li').classList.toggle('x', c.checked); });
 $('rp-more').onclick = () => recMenu(RP.id, true);
 $('rp-edit').onclick = () => { const x = item(RP.id); if(x?.b) editBook(x.b.id); else if(x) editCats(x.r.id); };
-/** ✏️ תיקון קטגוריות: גובר על הסוכן, והסוכן לומד ממנו */
 async function editCats(id){
   const x = item(id); if(!x) return; const r = x.r;
   const v = await ask('✏️ קטגוריות', [], {ok: 'שמירה', html: catPicker(r), init: d => catPickerBind(d, r.sub), read: d => catPickerRead(d)}); if(!v) return;
-  if(!v.type.length) v.type = ['other']; saveNote(Object.assign({id: 'cf:' + r.id, kind: 'catfix', recipeId: r.id}, v)); toast('✓ נשמר. הסוכן ילמד מזה'); renderRec();
+  if(!v.type.length) v.type = ['other']; saveNote(Object.assign({id: 'cf:' + r.id, kind: 'catfix', recipeId: r.id}, v)); toast('✓ נשמר.'); renderRec();
 }
 const catPicker = r => ל.CAT_AXES.filter(a => a.cats.some(c => !c.auto)).map(a => `<div class="field"><label>${a.name}</label><div class="opts" data-ax="${a.key}"${a.multi ? ' data-multi' : ''}>${a.cats.filter(c => !c.auto).map(c => `<button type="button" data-k="${c.key}" class="${[].concat(r[a.key] || []).includes(c.key) ? 'on' : ''}">${c.ic} ${esc(c.name)}</button>`).join('')}</div>${a.key === 'type' ? `<div class="opts" data-ax="sub" data-multi style="margin-top:8px"></div>` : ''}</div>`).join('');
 function catPickerBind(d, sub){
@@ -896,12 +824,8 @@ function catPickerBind(d, sub){
 }
 const catPickerRead = d => { const o = {}; d.querySelectorAll('[data-ax]').forEach(g => { const v = [...g.querySelectorAll('.on')].map(b => b.dataset.k); o[g.dataset.ax] = 'multi' in g.dataset ? v : v[0] || ''; }); return o; };
 
-/* =====================================================================
-   קטגוריות: רשת אריחים לפי ציר, ובתוך כל אריח רשימה עם סינון ומיון
-   ===================================================================== */
 const CT = {cat: null, sub: '', q: ''};
 const axisNow = () => ל.axisOf(D.config.catAxis || 'type').key;
-/** שורה של מתכון (קטגוריות, ספר, תוצאות חיפוש) */
 function lrow(x, o){
   const r = x.r, b = x.b, m = b && ל.lastMade(b), n = b?.made?.length || 0, id = b ? b.id : r.id, cls = x.cls && ל.CLASSES.find(c => c.k === x.cls);
   const s = o?.book ? [ל.catName('type', r.type[0]), m ? `הוכן ${nMany(n, 'פעם אחת', 'פעמים')} · אחרון ${ל.dm(m.at)}` : 'נבחר ' + ל.dm(b.at)] : [r.total && ל.about(r, 'total', ל.durText(r.total)), ל.levelName(r.level), b && n ? (n > 1 ? `הוכן ${n} פעמים` : '✓ הכנתי ' + ל.dm(m.at)) : r.source];
@@ -946,9 +870,6 @@ onHold($('ct-body'), '[data-cat]', el => {
     hide.length && [CT.hidden ? '🙈 בלי המוסתרות' : '👁 הצג קטגוריות מוסתרות', () => { CT.hidden = !CT.hidden; renderCats(); }], [pref('showEmpty') ? '⬜ בלי ריקות' : '⬜ הצג ריקות', () => saveConfig({showEmpty: !pref('showEmpty')})]]);
 });
 
-/* =====================================================================
-   הספר שלי
-   ===================================================================== */
 const BK = {status: 'all', q: ''};
 let SEL = null;
 const pendingUrls = () => ל.notesOf(NOTES(), 'addurl').filter(n => !C().recs.some(r => r.url === n.url) && !live(BOOK()).some(b => b.url === n.url));
@@ -956,7 +877,7 @@ function renderBook(){
   const c = C(), n = ל.bookCounts(BOOK()), l = ל.bookList(BOOK(), c.byId, {status: BK.status, q: BK.q}), left = live(SHOP()).filter(x => !x.done).length, pend = BK.status === 'all' || BK.status === 'try' ? pendingUrls() : [];
   $('bk-sub').textContent = n.all ? nRec(n.all) : ''; $('bk-shop').innerHTML = '🛒' + (left ? `<span class="n">${left}</span>` : '');
   $('bk-chips').innerHTML = [{k: 'all', name: 'הכול', ic: ''}, {k: 'fav', name: 'מועדפים', ic: '❤️'}, ...ל.STATUSES].map(s => `<button type="button" data-st="${s.k}" class="${BK.status === s.k ? 'on' : ''}">${s.ic} ${s.name} <small>${n[s.k]}</small></button>`).join('');
-  $('bk-list').innerHTML = pend.map(p => `<div class="lrow"><span class="pic">⏳</span><span class="b"><span class="t"><bdi>${esc(ל.domainOf(p.url))}</bdi></span><span class="s">הסוכן יקרא בלילה</span></span><button type="button" class="btn del" data-pd="${esc(p.id)}" aria-label="ביטול">🗑</button></div>`).join('') + l.map(x => lrow(x, {book: true})).join('')
+  $('bk-list').innerHTML = pend.map(p => `<div class="lrow"><span class="pic">⏳</span><span class="b"><span class="t"><bdi>${esc(ל.domainOf(p.url))}</bdi></span><span class="s">קישור</span></span><button type="button" class="btn del" data-pd="${esc(p.id)}" aria-label="ביטול">🗑</button></div>`).join('') + l.map(x => lrow(x, {book: true})).join('')
     || `<div class="empty">${n.all ? 'לא נמצא מתכון' : 'עוד אין כאן מתכונים.<br>✓ על מתכון מוסיף אותו לכאן'}</div>`;
   $('selbar').hidden = !SEL; if(SEL) $('selbar').innerHTML = `<b>${SEL.size} סומנו</b><button type="button" data-s="shop" aria-label="לקניות">🛒</button><button type="button" data-s="wa" aria-label="וואטסאפ">📤</button><button type="button" data-s="week" aria-label="השבוע">📅</button><button type="button" data-s="del" aria-label="מחיקה">🗑</button><button type="button" data-s="x" aria-label="סיום">✕</button>`;
 }
@@ -972,7 +893,6 @@ $('bk-list').onclick = e => { const p = e.target.closest('[data-pd]'), b = e.tar
   if(!b) return; const id = b.dataset.rid; if(!SEL) return openRec(id); SEL.has(id) ? SEL.delete(id) : SEL.add(id); SEL.size ? renderBook() : selEnd(); };
 $('bk-plan').onclick = () => openPlan(); $('bk-shop').onclick = () => openShop();
 
-/* ---------- "✓ הכנתי" ---------- */
 function openMade(id){
   const b = bookGet(id); if(!b) return; let stars = 0, again; const x = item(id);
   $('md-body').innerHTML = `<h2>איך יצא?</h2><div class="note" dir="auto" style="text-align:center">${esc(ל.titleOf(x.r))}</div><div class="starsel" role="radiogroup" aria-label="דירוג">${[1, 2, 3, 4, 5].map(i => `<button type="button" data-n="${i}" aria-label="${i} כוכבים">★</button>`).join('')}</div>
@@ -989,9 +909,6 @@ function openMade(id){
   $('dlg-made').showModal();
 }
 
-/* =====================================================================
-   הוספה ועריכה. שום מקור לא נשמר לבד: הכול עובר בעורך, ואני שומר
-   ===================================================================== */
 let ED = null;
 const lines = t => String(t || '').split('\n').map(x => x.trim()).filter(Boolean);
 function editBook(id, fill, found){
@@ -1034,7 +951,7 @@ function edRead(){
 $('be-save').onclick = () => {
   const o = edRead(); if(!o.title){ $('be-title').focus(); return toast('חסר שם למתכון', {err: true}); }
   let id = ED.id;
-  if(ED.base){ const src = ED.base.recipeId && C().byId.get(ED.base.recipeId), out = Object.assign({}, ED.base);   // רק מה ששונה ממה שהסוכן כתב נשמר כדריסה
+  if(ED.base){ const src = ED.base.recipeId && C().byId.get(ED.base.recipeId), out = Object.assign({}, ED.base);
     for(const k in o){ const s = src && (k === 'title' ? ל.titleOf(src) : k === 'ingredients' ? src.ingredients.map(ל.ingText) : src[k]), n = k === 'ingredients' ? o[k].map(ל.ingText) : o[k]; out[k] = src && k !== 'title' && k !== 'notes' && JSON.stringify(s ?? '') === JSON.stringify(n) ? (Array.isArray(o[k]) ? [] : typeof o[k] === 'number' ? 0 : '') : o[k]; }
     saveItems('book', [out]); }
   else{ const b = ל.newBook(o); id = b.id; saveItems('book', [b]); }
@@ -1043,7 +960,6 @@ $('be-save').onclick = () => {
 $('dlg-book').addEventListener('cancel', async e => {  if(e.target !== $('dlg-book')) return; if($('dlg-book').dataset.ok){ delete $('dlg-book').dataset.ok; return; } if(!ED || (!$('be-title').value.trim() && !$('be-ing').value.trim())) return; e.preventDefault();
   const o = edRead(), b = ED.base && ל.bookRecipe(ED.base, C().byId), same = b && o.title === ל.titleOf(b) && o.img === b.img && o.notes === (b.notes || '') && o.steps.join() === ל.dropEmptySubs(b.steps).join() && o.ingredients.map(ל.ingText).join() === ל.dropEmptySubs(b.ingredients).map(ל.ingText).join() && o.total === b.total && o.prep === b.prep && o.level === b.level;
   if(same || await sure('לסגור בלי לשמור?', 'סגירה בלי שמירה', {no: 'להמשיך לערוך'})) $('dlg-book').close(); });
-/** טקסט ← עורך מלא. במתכון קיים מחליף את השדות שנמצאו */
 function fillEditor(id, p, o){
   const n = p.ingredients.filter(i => !(i.head || ל.isSub(i))).length, s = p.steps.filter(x => !ל.isSub(x)).length, found = `נמצאו ${nMany(n, 'מצרך אחד', 'מצרכים')} ו${s === 1 ? 'שלב אחד' : '-' + s + ' שלבים'}. בודקים ושומרים`;
   p = Object.assign({}, p, o); if(!p.type?.length) p.type = guessType(p); p.main = p.main || guessMain(p);
@@ -1056,7 +972,6 @@ async function pasteRecipe(id, text){
   const v = text ? [text] : await ask('📋 הדבקת מתכון', [{label: 'הטקסט של המתכון, מכל מקום', area: true, req: true}], {ok: 'פירוק'}); if(!v) return;
   const p = ל.parseRecipeText(v[0]); if(!p.ingredients.length && !p.steps.length) toast('לא נמצאו מצרכים ושלבים. אפשר למלא ביד', {ms: 6000}); fillEditor(id, p);
 }
-/* ---------- ממסמך: txt, docx, PDF (עד 20 עמודים), דף אינטרנט שמור ---------- */
 async function unzipEntry(buf, name){
   const v = new DataView(buf), u8 = new Uint8Array(buf); let e = buf.byteLength - 22; while(e >= 0 && v.getUint32(e, true) !== 0x06054b50) e--; if(e < 0) throw new Error('הקובץ פגום');
   let p = v.getUint32(e + 16, true); const n = v.getUint16(e + 10, true), td = new TextDecoder();
@@ -1066,7 +981,6 @@ async function unzipEntry(buf, name){
   throw new Error('זה לא מסמך Word');
 }
 function loadScript(src, integrity){ return new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.integrity = integrity; s.crossOrigin = 'anonymous'; s.onload = res; s.onerror = () => rej(new Error('צריך אינטרנט כדי לקרוא PDF')); document.head.appendChild(s); }); }
-/** קורא ה-PDF נטען רק כשצריך, מכתובת קבועה ועם חתימה (integrity): קובץ ששונה לא ירוץ */
 async function pdfText(buf){
   const V = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/'; if(!window.pdfjsLib){ await loadScript(V + 'pdf.min.js', 'sha512-q+4liFwdPC/bNdhUpZx6aXDx/h77yEQtn4I1slHydcbZK34nLaR3cAeYSJshoxIOq3mjEf7xJE8YWIUHMn+oCQ==');
     const w = await fetch(V + 'pdf.worker.min.js', {integrity: 'sha512-BbrZ76UNZq5BhH7LL7pn9A4TKQpQeNCHOo65/akfelcIBbcVvYWOFQKPXIrykE3qZxYjmDX573oa4Ywsc7rpTw=='}); pdfjsLib.GlobalWorkerOptions.workerSrc = URL.createObjectURL(new Blob([await w.text()], {type: 'text/javascript'})); }
@@ -1082,15 +996,14 @@ function recipeFromHtml(html){
 }
 function htmlText(raw){ const d = new DOMParser().parseFromString(raw, 'text/html'); d.querySelectorAll('script,style,noscript,nav,footer,header,aside').forEach(x => x.remove()); d.querySelectorAll('br').forEach(x => x.replaceWith('\n')); d.querySelectorAll('p,div,li,h1,h2,h3,h4,h5,h6,tr,section,article').forEach(x => x.append('\n')); d.querySelectorAll('li').forEach(x => x.prepend('- ')); return (d.body?.textContent || '').replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n'); }
 function fileRecipe(id){
-  pickFile('.txt,.docx,.pdf,.html,.htm,image/*', async ([f]) => { const n = f.name.toLowerCase();
-    if(f.type.startsWith('image/')) return toast('צילום של מתכון: הסוכן קורא אותו. סוכן ← 📷 צילומים', {ms: 7000, btn: 'לשם', undo: () => { document.querySelectorAll('dialog[open]').forEach(d => d.close()); show('agent'); }});
+  pickFile('.txt,.docx,.pdf,.html,.htm', async ([f]) => { const n = f.name.toLowerCase();
+    if(f.type.startsWith('image/')) return toast('צילום לא נקרא כאן. אפשר להעתיק את הטקסט ולהדביק', {err: true, ms: 6000});
     toast('קורא את המסמך…', {ms: 20000});
     try{ let t;
-      if(/\.docx$/.test(n)) t = ל.docxText(await unzipEntry(await f.arrayBuffer(), 'word/document.xml')); else if(/\.pdf$/.test(n)){ t = await pdfText(await f.arrayBuffer()); if(t.replace(/\s/g, '').length < 40) throw new Error('PDF סרוק, בלי טקסט. אפשר לצלם ולהעלות במסך סוכן'); } else if(/\.doc$/.test(n)) throw new Error('קובץ Word ישן (doc): לשמור כ-docx או להעתיק את הטקסט');
+      if(/\.docx$/.test(n)) t = ל.docxText(await unzipEntry(await f.arrayBuffer(), 'word/document.xml')); else if(/\.pdf$/.test(n)){ t = await pdfText(await f.arrayBuffer()); if(t.replace(/\s/g, '').length < 40) throw new Error('PDF סרוק, בלי טקסט'); } else if(/\.doc$/.test(n)) throw new Error('קובץ Word ישן (doc): לשמור כ-docx או להעתיק את הטקסט');
       else{ t = await f.text(); if(/\.html?$/.test(n) || /^\s*<(!doctype|html)/i.test(t)){ const r = recipeFromHtml(t); if(r){ document.querySelector('.toast')?.remove(); return fillEditor(id, r); } t = htmlText(t); } }
       document.querySelector('.toast')?.remove(); pasteRecipe(id, t); }catch(e){ toast(e.message || 'הקובץ לא נקרא', {err: true, ms: 7000}); } });
 }
-/* ---------- מקישור: קודם קוראים את הדף בטלפון (נתוני מתכון מובנים). לא הצליח: הסוכן יקרא בלילה ---------- */
 async function linkRecipe(url){
   if(!url){ const v = await ask('🔗 מתכון מקישור', [{label: 'הקישור', ph: 'https://', ltr: true, req: true}], {ok: 'הוספה'}); if(!v) return; url = (v[0].match(/https?:\/\/\S+/) || [])[0]; }
   if(!url || !/^https?:\/\/[^/]+\.[^/]+/.test(url)) return toast('זה לא קישור תקין', {err: true});
@@ -1099,20 +1012,13 @@ async function linkRecipe(url){
   if(kind === 'site'){ toast('קורא את המתכון…', {ms: 15000});
     try{ const H = window.Capacitor?.Plugins?.CapacitorHttp, ac = new AbortController(); setTimeout(() => ac.abort(), 12000); const html = H ? (await H.get({url, responseType: 'text', connectTimeout: 12000, readTimeout: 12000})).data : await (await fetch(url, {signal: ac.signal})).text(), r = recipeFromHtml(String(html));
       if(r && r.ingredients.length){ document.querySelector('.toast')?.remove(); return fillEditor(null, r, {url, source: ל.domainOf(url)}); } }catch(e){} }
-  saveNote({id: 'url:' + uid(), kind: 'addurl', url}); toast('⏳ הסוכן יקרא את הדף בלילה ויוסיף לספר', {ms: 6000}); if(screen !== 'book') show('book');
+  toast('לא הצלחתי לקרוא את הדף. אפשר להעתיק ממנו את הטקסט ולהדביק', {err: true, ms: 7000, undo: () => pasteRecipe(), btn: 'הדבקה'});
 }
-/** טקסט ששותף מאפליקציה אחרת */
 function handleShared(s){
   const text = [s.subject, s.text].filter(Boolean).join('\n').trim(); if(!text) return; const info = ל.inboxInfo(text), url = info.links[0], rest = text.replace(/https?:\/\/\S+/g, '').trim();
-  sheet('מה לעשות עם זה?', [url && ['🧾 מתכון מהקישור', () => linkRecipe(url)], rest.length > 60 && ['📋 לפרק את הטקסט למתכון', () => pasteRecipe(null, text)], ['📲 לתת לסוכן לסנן', () => sendInbox(text)], !url && ['🛒 לקניות', () => { const l = text.split(/\n|,/).map(x => x.replace(/^[\s•\-*▫️]+/, '').trim()).filter(x => x && x.length < 50); saveItems('shop', l.map(x => ל.shopItem(x))); toast(`✓ ${l.length} לקניות`); }]], {sub: text.slice(0, 160)});
+  sheet('מה לעשות עם זה?', [url && ['🧾 מתכון מהקישור', () => linkRecipe(url)], rest.length > 60 && ['📋 לפרק את הטקסט למתכון', () => pasteRecipe(null, text)], !url && ['🛒 לקניות', () => { const l = text.split(/\n|,/).map(x => x.replace(/^[\s•\-*▫️]+/, '').trim()).filter(x => x && x.length < 50); saveItems('shop', l.map(x => ל.shopItem(x))); toast(`✓ ${l.length} לקניות`); }]], {sub: text.slice(0, 160)});
 }
-/* ---------- מה ששלח מיוז: הסוכן קורא, מסנן ומכניס. כאן רק מוסרים לו ---------- */
-function sendInbox(text){ const i = ל.inboxInfo(text); saveNote({id: 'in:' + uid(), kind: 'inbox', text: text.slice(0, 60000), n: i.n}); toast(`📲 ${i.n ? nRec(i.n) + ' ' : ''}נמסר לסוכן. הוא יסנן בריצה הבאה`, {ms: 6000}); }
-async function pasteInbox(){ const v = await ask('📥 הדבקה ממיוז', [{label: 'כל ההודעה של מיוז: קישורים, מתכונים או הכול יחד', area: true, req: true}], {ok: 'מסירה לסוכן', note: 'הסוכן מוריד כפולים ומה שלא מתאים לפרופיל, ומכניס את השאר לכרטיסים'}); if(v) sendInbox(v[0]); }
 
-/* =====================================================================
-   תכנון שבוע. {id: תאריך, recipeId: מזהה הרשומה בספר, done}
-   ===================================================================== */
 let PLW = null;
 function setPlan(date, bookId, quiet){
   const was = PLAN().find(p => p.id === date), b = bookGet(bookId); if(!b) return;
@@ -1140,9 +1046,6 @@ $('pl-body').addEventListener('click', e => { const w = e.target.closest('[data-
 const dayMenu = el => { const d = el.dataset.day, p = ל.planOf(PLAN(), d); if(!p) return pickFor(d); sheet(ל.dayShort(d), [['📖 פתיחה', () => openRec(p.recipeId)], ['🔄 החלפה', () => pickFor(d)], [p.done ? '↩️ עוד לא הוכן' : '✓ הוכן', () => saveItems('plan', [Object.assign({}, p, {done: !p.done})])], ['🗑 הסרה', () => clearPlan(d)]]); };
 onHold($('pl-body'), '[data-day]', dayMenu);
 
-/* =====================================================================
-   רשימת קניות
-   ===================================================================== */
 function addShop(recs){
   const list = recs.map(r => ({id: item(r.id)?.b?.id || r.id, ingredients: r.ingredients})), a = ל.shopAdd(SHOP(), list, PROF.pantry); store(PFX + 'דילגתי', JSON.stringify(a.skipped));
   if(!a.added) return toast(a.skipped.length ? 'הכול כבר ברשימה או בבית' : 'כל המצרכים כבר ברשימה', {ms: 4000});
@@ -1167,9 +1070,6 @@ function shopWire(box){
 }
 shopWire($('sh-body'));
 
-/* =====================================================================
-   מצב בישול: כל שלב בכרטיס על כל המסך. המקום נשמר כל עוד האפליקציה פתוחה
-   ===================================================================== */
 let CK = null; const CKPOS = {}; let wakeLock = null;
 async function awake(on){
   if(on && !pref('cookAwake')) return; if(NATIVE) return NPhone.keepAwake({on}).catch(() => {});
@@ -1197,9 +1097,6 @@ $('ck-w').addEventListener('scroll', () => { if(!CK || CK.to != null) return; co
 $('ck-w').addEventListener('click', e => { const t = e.target.closest('[data-tm]'); if(t) stepTimer(CK.id, +t.dataset.step, +t.dataset.tm); });
 $('dlg-cook').addEventListener('close', () => { awake(false); });
 
-/* =====================================================================
-   טיימרים: צלצול עד "עצור", גם כשהאפליקציה סגורה (שעון מעורר נייטיב)
-   ===================================================================== */
 const TM = () => D.file.timers.items, tmGet = id => TM().find(t => t.id === id);
 const timerList = () => live(TM()).filter(t => !t.stopped && t.at > Date.now() - 3600e3).sort((a, b) => a.at - b.at);
 const saveTimer = t => saveItems('timers', [t]);
@@ -1209,7 +1106,6 @@ async function newTimer(){ const r = await ask('⏱ טיימר', [{label: 'כמ�
 let audioCtx = null, alarm = null, tmrOpen = null;
 const unlockAudio = () => { try{ audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)(); if(audioCtx.state === 'suspended') audioCtx.resume(); }catch(e){} };
 document.addEventListener('pointerdown', unlockAudio, {passive: true});
-/* 3 צלילים. באפליקציה: קבצי snd_* של השעון המעורר, בעוצמות v1–v3 או מלאה */
 const SOUNDS = [['kitchen', '🍳 צפצוף מטבח', 'square', [[1046, 0], [1318, .09]]], ['bells', '🔔 פעמונים', 'sine', [[880, 0], [1108, .18], [1318, .36]]], ['digital', '📟 שעון דיגיטלי', 'square', [[1568, 0], [1568, .12]]]];
 const VOLS = [[1, 'חלש'], [2, 'בינוני'], [3, 'חזק'], [4, 'הכי חזק']], sndNow = () => D.config.timerSound || 'kitchen', volNow = () => +D.config.timerVol || 4;
 const nativeSound = () => 'snd_' + sndNow() + (volNow() < 4 ? '_v' + volNow() : '');
@@ -1244,156 +1140,6 @@ function tick(){ const list = timerList(); if(!list.length && !$('timer-bar') &&
   for(const t of list) if(t.at <= Date.now() && !announced.has(t.id)){ announced.add(t.id); store(PFX + 'טיימרים.הוכרזו', JSON.stringify([...announced].slice(-50))); startAlarm(t); } renderTimers(); if($('dlg-timer').open) renderTimerDlg(); }
 setInterval(tick, 1000);
 
-/* =====================================================================
-   מקורות: מה הסוכן קורא ומה מיוז מביא, וכמה כל אחד הביא
-   ===================================================================== */
-let srcEdit = false, srcAll = false;
-function renderSrc(){
-  const v = ל.sourceStats(SRC.items, C().recs, NOTES(), AGENT.run), sum = l => l.reduce((a, s) => a + s.total, 0);
-  $('sr-sub').textContent = nRec(sum(v.agent) + sum(v.muse)); $('sr-edit').textContent = srcEdit ? '✓' : '✏️'; $('fab').hidden = false;
-  const num = s => `<span class="srcn"><b>${s.total}</b><small>${s.last ? '+' + s.last + ' באחרונה' : 'אין חדש'}</small></span>`, del = s => srcEdit && s.id ? `<button type="button" class="btn del" data-sd="${esc(s.id)}" aria-label="מחיקת ${esc(s.name)}">🗑</button>` : '';
-  const st = s => s.pending ? '⏳ הסוכן ינסה בריצה הבאה' : s.at ? (s.ok ? 'נקרא ' : 'לא נקרא ') + ל.timeAgo(s.at, Date.now()) : '';
-  const few = srcEdit || srcAll ? [] : v.agent.filter(s => s.total < 5 && !s.pending), rest = few.length > 1 ? few : [], main = v.agent.filter(s => !rest.includes(s));   // אתרים קטנים: שורה אחת, "אחר"
-  $('sr-body').innerHTML = `<div class="card"><h2>🤖 הסוכן<span class="side">${nRec(sum(v.agent))}</span></h2>${main.concat(rest.length ? {other: true, total: sum(rest), last: rest.reduce((a, s) => a + s.last, 0)} : []).map(s => s.other ? `<div class="it"><button type="button" class="b" data-few><span class="t">אחר</span><span class="s">${rest.length} אתרים עם פחות מ-5 מתכונים. להצגה ›</span></button>${num(s)}</div>` : `<div class="it"><button type="button" class="b" data-open="${esc(s.url)}"><span class="t" dir="auto">${esc(s.name)}</span>${st(s) ? `<span class="s">${esc(st(s))}</span>` : ''}</button>${num(s)}${del(s)}</div>`).join('') || '<div class="note">עוד אין. אחרי הריצה הראשונה יופיעו כאן האתרים</div>'}
-      ${v.blocked.length ? `<div class="note" style="margin-top:10px">לא נקראים (חסומים או בתשלום): ${srcEdit ? '' : v.blocked.map(s => `<bdi>${esc(s.name)}</bdi>`).join(', ')}</div>${srcEdit ? v.blocked.map(s => `<div class="it"><span class="b" dir="auto">${esc(s.name)}</span>${del(s)}</div>`).join('') : ''}` : ''}</div>
-    <div class="card"><h2>📲 מיוז<span class="side">${nRec(sum(v.muse))}</span></h2>${v.muse.map(s => `<div class="it"><span class="b"><span class="t">${s.name}</span></span>${num(s)}</div>`).join('')}</div>
-    <div class="note">"באחרונה" = בריצה האחרונה של הסוכן</div>`;
-}
-$('sr-edit').onclick = () => { srcEdit = !srcEdit; renderSrc(); };
-async function addSource(){ const v = await ask('🌐 מקור חדש', [{label: 'שם', req: true}, {label: 'קישור', ph: 'https://', ltr: true, req: true}], {ok: 'הוספה', note: 'הסוכן ינסה לקרוא אותו בריצה הבאה'}); if(!v) return; if(!/^https?:\/\/\S+\.\S+/.test(v[1])) return toast('הקישור לא תקין', {err: true}); saveNote({id: 'src:' + uid(), kind: 'srcadd', name: v[0], url: v[1]}); toast('✓ נוסף'); }
-$('sr-body').onclick = e => { if(e.target.closest('[data-few]')){ srcAll = true; return renderSrc(); } const o = e.target.closest('[data-open]'), d = e.target.closest('[data-sd]');
-  if(o) return openUrl(o.dataset.open);
-  if(d){ const sid = d.dataset.sd, mine = NOTES().find(n => n.id === sid && n.kind === 'srcadd'); if(mine){ saveItems('notes', [Object.assign({}, mine, {deleted: true})]); return toast('נמחק', {undo: () => saveItems('notes', [mine])}); } const rec = {id: 'sd:' + sid, kind: 'srcdel', sid}; saveNote(rec); toast('🗑 נמחק', {undo: () => saveNote(Object.assign({}, rec, {deleted: true}))}); } };
-
-/* =====================================================================
-   סוכן: הרצה, שאלות, פרופיל, צילומים, מיוז, מה למדתי, פידבק, ריצות
-   ===================================================================== */
-const DOC_RE = /\.(jpe?g|png|webp|pdf|docx|txt)$/i;
-let RUN = storeJson(PFX + 'ריצה', {}), IMG = {n: 0, at: 0, busy: ''};
-/* ---------- משימות ותשובות: כל ריצה מחזירה תשובה ---------- */
-const READ_KEY = PFX + 'תשובה.נקראה';
-const unread = () => AGENT.answers.filter(a => a.at > (store(READ_KEY) || ''));
-let ansAll = false;
-let TASK_APP = false;   // המשימה הבאה: תוכן, או שינוי באפליקציה עצמה
-/** שינוי באפליקציה יוצא לכל מי שמשתמש בה, ולכן רק אצל בעל המאגר */
-const canApp = () => PID === 'p1';
-async function sendTask(text, re, app){
-  const id = 'tk:' + uid(); saveNote(Object.assign({id, kind: 'task', text}, re ? {re} : {}, app ? {app: true} : {})); show('agent');
-  if(!tokenOk()) return toast('המשימה נשמרה. כדי לשלוח: הגדרות ← 🔗 חיבור לסוכן', {err: true, ms: 7000});
-  try{ const busy = running(); await syncAll(); if(SYNC_ERR) throw new Error(SYNC_ERR); await (app ? dispatchApp({action: 'build', task: id}, id) : dispatchRun(id)); toast(app ? '📱 נשלח. כשהגרסה תהיה מוכנה היא תופיע כאן לאישור' : busy ? '🎯 נשלח. יתחיל כשהריצה הנוכחית תסתיים' : '🎯 הסוכן התחיל. התשובה תופיע כאן'); }
-  catch(e){ toast(`${e.message || e}. המשימה נשמרה${app ? '. אפשר ללחוץ עליה ▶' : ', והסוכן יבצע אותה בריצה הבאה'}`, {err: true, ms: 8000}); }
-}
-function ansHtml(){
-  const T = ל.taskList(AGENT, NOTES()), by = new Map(T.map(x => [x.n.id, x.n])), wait = T.filter(x => !x.a), list = AGENT.answers.slice(0, ansAll ? 40 : 4), recs = C().byId;
-  const link = id => recs.has(id) ? `<button type="button" data-ar="${esc(id)}" dir="auto">🍽️ ${esc(ל.titleOf(recs.get(id)))}</button>` : '';
-  if(!wait.length && !list.length) return '<div class="note">אחרי כל ריצה ואחרי כל משימה תופיע כאן תשובה</div>';
-  return wait.map(({n}) => `<div class="ans"><div class="aq" dir="auto">${n.app ? '📱' : '🎯'} ${esc(n.text)}</div><div class="at">${running() && RUN.task === n.id ? '🟡 הסוכן עובד על זה עכשיו' : '⏳ מחכה לסוכן'} · ${whenText(n.at)}</div><div class="btns"><button type="button" class="btn" data-td="${esc(n.id)}">ביטול</button>${running() ? '' : `<button type="button" class="btn" data-tr="${esc(n.id)}">▶ להריץ עכשיו</button>`}</div></div>`).join('')
-    + list.map(a => { const n = by.get(a.tid), l = a.recipes.map(link).filter(Boolean); return `<div class="ans" data-ans="${esc(a.id)}"><div class="aq" dir="auto">${a.kind === 'task' ? (a.app ? '📱 ' : '🎯 ') + esc(n ? n.text : 'משימה') : a.kind === 'app' ? '📱 גרסה חדשה' : '🔄 ריצה רגילה'}</div><div class="at">${whenText(a.at)}</div><p dir="auto">${a.ok ? '' : '⚠️ '}${esc(a.text)}</p>${l.length ? `<div class="links">${l.slice(0, 6).join('')}</div>${l.length > 6 ? `<div class="note">ועוד ${l.length - 6}</div>` : ''}` : ''}${a.kind === 'task' ? `<div class="btns"><button type="button" class="btn" data-re="${esc(a.id)}">↩️ בקשת המשך</button>${a.ok || !n ? '' : `<button type="button" class="btn" data-ta="${esc(n.id)}">🔁 לשלוח שוב</button>`}${a.needsApp && n && canApp() ? `<button type="button" class="btn" data-tapp="${esc(n.id)}">📱 לשנות את האפליקציה</button>` : ''}</div>` : ''}</div>`; }).join('')
-    + (AGENT.answers.length > list.length ? '<button type="button" class="btn" data-more>תשובות קודמות</button>' : '');
-}
-const TASK_EX = ['3 ארוחות ערב עד 10 דקות עבודה, מחזה עוף', 'מתכון לעוגת שוקולד בלי גלוטן', 'מה אפשר להכין מ…'];
-const APP_EX = ['להוסיף כפתור שיתוף בדף המתכון', 'להגדיל את הטקסט במצב בישול', 'לתקן: …'], ex = () => TASK_APP ? APP_EX : TASK_EX;
-/** גרסה שהסוכן הכין, עם צילומי מסך. רק מכאן היא יוצאת */
-function releaseHtml(r){
-  if(!r || !canApp()) return ''; const out = running() && RUN.act === 'release', bye = running() && RUN.act === 'drop';
-  return `<div class="card" id="ag-rel"><h2>📱 גרסה ${r.v} מחכה לאישור</h2><p dir="auto" style="margin:4px 0 8px;line-height:1.55;white-space:pre-line">${esc(r.text)}</p>${r.changes.length ? `<ul style="margin:0 0 10px;padding-inline-start:20px;line-height:1.6">${r.changes.map(x => `<li dir="auto">${esc(x)}</li>`).join('')}</ul>` : ''}${r.shots.length ? `<div class="rshots">${r.shots.map((p, i) => `<button type="button" data-rshot="${esc(p)}" aria-label="צילום ${i + 1}"><img data-loc="${esc(p)}" src="data:," alt="צילום מסך ${i + 1}" onerror="picFail(this)"></button>`).join('')}</div>` : ''}
-    <div class="note">כל הבדיקות עברו. לא נבדק על טלפון אמיתי</div>${out ? '<div class="note">🟡 הגרסה בדרך. בערך 10 דקות</div>' : bye ? '<div class="note">🟡 מבטל…</div>' : `<div class="btns"><button type="button" class="btn primary" data-g="rel">🚀 לשחרר</button><button type="button" class="btn" data-g="relfix">✏️ לתקן</button><button type="button" class="btn" data-g="reldrop">🗑 לבטל</button></div>`}</div>`;
-}
-const running = () => RUN.status && RUN.status !== 'completed';
-function renderAgent(){
-  const a = AGENT, run = a.run, qs = ל.openQuestions(a, NOTES()), ln = ל.learnedView(a, NOTES()), fb = ל.notesOf(NOTES(), 'feedback').slice().sort((x, y) => x.at < y.at ? 1 : -1).slice(0, 8), inb = ל.notesOf(NOTES(), 'inbox').filter(n => !a.inboxDone.some(d => d.id === n.id));
-  const keep = ['ag-fb', 'ag-task'].map(i => [i, $(i)?.value]), foc = document.activeElement?.id, now = Date.now();
-  $('ag-sub').textContent = running() ? `🟡 רץ… ${Math.max(0, Math.round((now - Date.parse(RUN.at)) / 6e4))} דק׳` : ''; $('ag-run').disabled = !!running();
-  $('ag-body').innerHTML = `${!tokenOk() ? '<div class="flag"><span>הסוכן עוד לא מחובר</span><button type="button" data-g="conn">לחיבור ›</button></div>' : ''}
-    <div class="note">${run ? `ריצה אחרונה: ${ל.ago(run.at, now)} · ${run.sites} אתרים · ${nRec(run.n)}${run.failed ? ` · ${run.failed} נכשלו` : ''}` : 'עוד לא הייתה ריצה'}</div>
-    ${releaseHtml(a.release)}
-    <div class="card"><h2>🎯 משימה לסוכן</h2>${canApp() ? `<div class="seg" id="ag-kind" style="margin-bottom:8px"><button type="button" data-tk="0" class="${TASK_APP ? '' : 'on'}" aria-pressed="${!TASK_APP}">🍲 מתכונים ותוכן</button><button type="button" data-tk="1" class="${TASK_APP ? 'on' : ''}" aria-pressed="${TASK_APP}">📱 שינוי באפליקציה</button></div>` : ''}<div class="note">${TASK_APP ? 'הסוכן משנה את האפליקציה, בודק ומראה לך צילומים. גרסה יוצאת רק אחרי שלוחצים "לשחרר". משתמש יותר במכסת Claude' : 'הסוכן עושה רק את זה, בלי ריצה רגילה, ומחזיר תשובה'}</div><textarea id="ag-task" rows="3" dir="auto" placeholder="למשל: ${ex()[0]}" aria-label="משימה לסוכן"></textarea>
-      <div class="chips" style="margin-top:6px">${ex().map((t, i) => `<button type="button" data-ex="${i}">${esc(t)}</button>`).join('')}</div><div class="btns"><button type="button" class="btn primary" data-g="task">🎯 שליחה והרצה</button></div></div>
-    <div class="card" id="ag-ans"><h2>💬 תשובות הסוכן</h2>${ansHtml()}</div>
-    ${qs.length ? `<div class="card"><h2>❓ שאלות</h2>${qs.map(q => `<div class="field"><div dir="auto" style="margin-bottom:8px">${esc(q.q)}</div><div class="opts">${q.options.map(o => `<button type="button" data-qa="${esc(q.id)}" data-v="${esc(o)}">${esc(o)}</button>`).join('')}<button type="button" data-qa="${esc(q.id)}" aria-label="תשובה חופשית">✏️</button></div></div>`).join('')}</div>` : ''}
-    <div class="card"><h2>🥘 פרופיל טעם<button type="button" class="tag side" data-g="prof" style="margin:0">✏️ עריכה</button></h2><div class="kv">${ל.profileLines(PROF).map(([k, v]) => `<span>${k}</span><span dir="auto">${esc(v)}</span>`).join('')}</div></div>
-    <div class="card"><h2>📷 צילומים וקבצים<span class="side">${IMG.busy ? 'מעלה ' + IMG.busy : IMG.n ? IMG.n + ' מחכים' : ''}</span></h2><div class="note">צילום, PDF או Word, גם כמה יחד וגם כמה מתכונים בקובץ אחד. הסוכן קורא ומכניס לספר שלך</div><div class="btns" style="margin-top:4px"><button type="button" class="btn" data-g="img">📷 צילומים</button><button type="button" class="btn" data-g="doc">📄 PDF / Word</button></div>${a.imgDone.slice(-3).reverse().map(x => `<div class="note" dir="auto">✓ ${esc(x.text)}</div>`).join('')}</div>
-    <div class="card"><h2>📲 מתכונים ממיוז<span class="side">${inb.length ? inb.length + ' ממתינות' : ''}</span></h2><div class="note">מיוז מביא מהרשתות, והסוכן מסנן ומכניס</div><div class="btns" style="margin-top:4px"><button type="button" class="btn" data-g="inbox">📥 הדבקה</button><button type="button" class="btn" data-g="muse">📋 מה לתת למיוז</button></div>
-      ${a.inboxDone.slice(-3).reverse().map(x => `<div class="note" dir="auto">✓ ${esc(x.text || `נכנסו ${x.added}, סוננו ${x.dropped}`)}${x.at ? ' · ' + ל.timeAgo(x.at, now) : ''}</div>`).join('')}</div>
-    ${ln.length ? `<div class="card"><h2>💡 מה למדתי</h2>${ln.map(x => `<div class="it"><span class="b" dir="auto">${esc(x.text)}</span><button type="button" data-fg="${esc(x.id)}" aria-label="לשכוח">🗑</button></div>`).join('')}</div>` : ''}
-    <div class="card"><h2>✉️ העדפה קבועה</h2><div class="note">משפיעה על כל הריצות הבאות. לבקשה אחת: 🎯 משימה</div><textarea id="ag-fb" rows="3" dir="auto" placeholder="למשל: פחות קינוחים, יותר מרקים" aria-label="פידבק לסוכן"></textarea><div class="btns" style="margin-top:8px"><button type="button" class="btn primary" data-g="fb">שליחה</button></div>
-      ${fb.map(n => { const r = a.replies.find(x => x.fid === n.id); return `<div class="it"><span class="b" dir="auto">${esc(n.text)}<span class="s">${r ? '🤖 ' + (r.done ? '✓ ' : '') + esc(r.text) : '⏳ ייקרא בריצה הבאה'}</span></span><button type="button" data-fd="${esc(n.id)}" aria-label="מחיקה">🗑</button></div>`; }).join('')}</div>
-    ${a.runs.length ? `<div class="card"><h2>🕘 ריצות אחרונות</h2>${a.runs.slice(0, 10).map(r => `<div class="it"><span class="b"><span class="t">${r.kind === 'task' ? '🎯 ' : ''}${whenText(r.at)}</span><span class="s">${esc([r.mins && r.mins + ' דק׳', nRec(r.n), r.failed && r.failed + ' נכשלו', r.err && '⚠️ ' + r.err].filter(Boolean).join(' · '))}</span></span></div>`).join('')}</div>` : ''}`;
-  for(const [i, v] of keep) if(v) $(i).value = v; if(foc === 'ag-fb' || foc === 'ag-task') $(foc).focus(); imgCount();
-  if(screen === 'agent' && !document.hidden && unread().length) { store(READ_KEY, a.answers[0].at); setTimeout(navBadges); }
-}
-$('ag-body').addEventListener('click', async e => {
-  const g = e.target.closest('[data-g]')?.dataset.g, q = e.target.closest('[data-qa]'), f = e.target.closest('[data-fg]'), d = e.target.closest('[data-fd]');
-  if(q){ const qq = AGENT.questions.find(x => x.id === q.dataset.qa); let v = q.dataset.v; if(!v){ const r = await ask(qq.q, [{label: 'התשובה שלי', req: true}], {ok: 'שליחה'}); if(!r) return; v = r[0]; }
-    const p = ל.applyAnswer(PROF, qq, v), was = PROF, rec = {id: 'ans:' + qq.id, kind: 'answer', qid: qq.id, q: qq.q, a: v}; if(p) saveProf(p, true); saveNote(rec); return toast(p ? '✓ הפרופיל עודכן' : '✓ הסוכן יקבל בריצה הבאה', {undo: () => { if(p) saveProf(was, true); saveNote(Object.assign({}, rec, {deleted: true})); }}); }
-  if(f){ const x = AGENT.learned.find(y => y.id === f.dataset.fg), rec = {id: 'fg:' + x.id, kind: 'forget', lid: x.id, text: x.text}; saveNote(rec); return toast('🗑 הסוכן ישכח', {undo: () => saveNote(Object.assign({}, rec, {deleted: true}))}); }
-  if(d){ const n = NOTES().find(x => x.id === d.dataset.fd); saveItems('notes', [Object.assign({}, n, {deleted: true})]); return toast('נמחק', {undo: () => saveItems('notes', [n])}); }
-  const X = k => e.target.closest(`[data-${k}]`)?.dataset[k], note = id => NOTES().find(n => n.id === id);
-  if(X('ar')) return openRec(X('ar')); if(X('more') != null){ ansAll = true; return renderAgent(); } if(X('ex') != null){ $('ag-task').value = ex()[+X('ex')].replace('…', ''); return $('ag-task').focus(); }
-  if(X('td')){ const n = note(X('td')); saveItems('notes', [Object.assign({}, n, {deleted: true})]); return toast('המשימה בוטלה', {undo: () => saveItems('notes', [n])}); }
-  if(X('tr')){ if(!tokenOk()) return toast('קודם מחברים את הסוכן (הגדרות ← 🔗 חיבור לסוכן)', {err: true}); try{ await syncAll(); if(note(X('tr'))?.app) await dispatchApp({action: 'build', task: X('tr')}, X('tr')); else await dispatchRun(X('tr')); toast('🎯 הסוכן התחיל'); }catch(err){ toast(err.message || String(err), {err: true, ms: 7000}); } return; }
-  if(X('ta')){ const n = note(X('ta')); return sendTask(n.text, n.re, n.app); }
-  if(X('tapp')){ const n = note(X('tapp')); if(await sure('לשלוח את זה כשינוי באפליקציה?', '📱 שליחה', {note: 'הסוכן ישנה ויבדוק. שום דבר לא יוצא בלי האישור שלך'})) sendTask(n.text, '', true); return; }
-  if(X('tk')){ TASK_APP = X('tk') === '1'; return renderAgent(); }
-  if(X('rshot')) return bigPic(X('rshot'));
-  if(X('re')){ const r = await ask('↩️ בקשת המשך', [{label: 'מה לשנות או להוסיף?', area: true, req: true}], {ok: '🎯 שליחה', note: 'הסוכן יקבל גם את הבקשה והתשובה הקודמות'}); if(r) sendTask(r[0], X('re'), AGENT.answers.find(a => a.id === X('re'))?.app); return; }
-  if(g === 'task'){ const t = $('ag-task').value.trim(); if(!t) return $('ag-task').focus(); $('ag-task').value = ''; return sendTask(t, '', TASK_APP && canApp()); }
-  if(g === 'rel' || g === 'relfix' || g === 'reldrop') return releaseAct(g);
-  if(g === 'conn'){ show('prefs'); pfGo('conn'); } if(g === 'prof') openProfile(); if(g === 'inbox') pasteInbox(); if(g === 'muse') museInfo();
-  if(g === 'img'){ if(!tokenOk()) return toast('קודם מחברים את הסוכן (הגדרות ← 🔗 חיבור לסוכן)', {err: true}); pickFile('image/*', imgUpload, true); }
-  if(g === 'doc'){ if(!tokenOk()) return toast('קודם מחברים את הסוכן (הגדרות ← 🔗 חיבור לסוכן)', {err: true}); pickFile('.pdf,.docx,.txt', imgUpload, true); }
-  if(g === 'fb'){ const t = $('ag-fb').value.trim(); if(!t) return $('ag-fb').focus(); $('ag-fb').value = ''; saveNote({id: 'fb:' + uid(), kind: 'feedback', text: t}); toast('✉️ נשלח. הסוכן קורא בריצה הבאה'); }
-});
-function museInfo(){ ask('📋 מה לתת למיוז', [], {ok: '📋 העתקה', no: 'סגירה', html: `<div class="note">מעתיקים למיוז, ובמקום המסומן מדביקים את המפתח שלו. המפתח הזה יכול רק להוסיף הודעות לתיבה: בלי גישה לספר, לפרופיל ולמתכונים.</div><textarea rows="11" readonly dir="auto" aria-label="ההודעה למיוז">${esc(ל.museText())}</textarea>${tokenOk() ? '' : '<div class="note">⚠️ הכתובת תעבוד רק אחרי שהמאגר הפרטי יוקם. עד אז: 📥 הדבקה</div>'}`}).then(v => { if(v) copyText(ל.museText()); }); }
-const fileB64 = f => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1] || ''); r.onerror = () => rej(new Error('הקובץ לא נקרא')); r.readAsDataURL(f); });
-/** צילום מוקטן, או קובץ כמו שהוא. השם מתחיל במזהה שלי, כדי שהסוכן ידע לאיזה ספר להכניס */
-async function imgUpload(files){
-  const p = ל.localParts(Date.now(), ל.TZ_IL), st = `${p.date}_${p.time.replace(':', '-')}`; let ok = 0;
-  if(!PID) await syncNow(true); if(!PID) return;
-  for(const [i, f] of files.entries()){ IMG.busy = `${i + 1}/${files.length}`; renderAll();
-    try{ const im = f.type.startsWith('image/'), ext = im ? 'jpg' : (/\.(pdf|docx|txt)$/i.exec(f.name) || [])[1]?.toLowerCase(); if(!ext) throw new Error(/\.doc$/i.test(f.name) ? 'קובץ Word ישן (doc): לשמור כ-docx ולהעלות שוב' : 'אפשר רק צילום, PDF, Word או טקסט'); if(!im && f.size > 15e6) throw new Error(`${f.name}: גדול מ-15MB`);
-      const r = await gh('PUT', `צילומים/מתכונים/${PID}~${st}-${uid().slice(-4)}.${ext}`, {message: 'מתכון מהטלפון', content: im ? (await shrinkImage(f, 1600)).split(',')[1] : await fileB64(f), branch: ל.REPO.branch}); if(r.status !== 200 && r.status !== 201) throw new Error('ההעלאה נכשלה (' + r.status + ')'); ok++; }catch(e){ toast(e.message || String(e), {err: true, ms: 6000}); } }
-  IMG.busy = ''; IMG.n += ok; IMG.at = Date.now(); renderAll(); if(ok && await sure(`✓ ${ok === 1 ? 'קובץ אחד עלה' : ok + ' קבצים עלו'}. להריץ את הסוכן עכשיו?`, '▶ הרצה', {no: 'בלילה'})) runNow();
-}
-async function imgCount(){ if(!tokenOk() || Date.now() - IMG.at < 6e4) return; IMG.at = Date.now(); try{ const r = await gh('GET', 'צילומים/מתכונים'), n = r.status === 200 && Array.isArray(r.data) ? r.data.filter(x => DOC_RE.test(x.name) && (!x.name.includes('~') || x.name.startsWith(PID + '~'))).length : 0; if(n !== IMG.n){ IMG.n = n; if(screen === 'agent') renderAgent(); } }catch(e){} }
-const ACT_URL = p => `https://api.github.com/repos/${ל.REPO.owner}/${ל.REPO.name}/actions/${p}`;
-$('ag-run').onclick = async () => { if(!tokenOk()) return toast('קודם מחברים את הסוכן (הגדרות ← 🔗 חיבור לסוכן)', {err: true}); if(await sure('להריץ ריצה רגילה עכשיו?', '▶ הרצה', {note: 'הסוכן עובר על כל האתרים ועל מה שמיוז שלח. בערך 20 דקות, ואפשר לסגור את האפליקציה. לבקשה אחת: 🎯 משימה'})) runNow(); };
-async function runNow(){ try{ await syncAll(); await dispatchRun(); toast('▶ הסוכן התחיל'); }catch(e){ toast(e.message || String(e), {err: true, ms: 7000}); } }
-/** סנכרון שבטוח כולל את מה שנכתב הרגע (גם אם סנכרון קודם עוד רץ) */
-const syncAll = async () => { if(syncBusy) await syncBusy; await syncNow(); };
-/** שינוי באפליקציה: app.yml. inputs: action = build / release / drop */
-async function dispatchApp(inputs, task){
-  const r = await gh('POST', ACT_URL('workflows/app.yml/dispatches'), {ref: ל.REPO.branch, inputs}); if(r.status === 401 || r.status === 403 || r.status === 404) throw new Error('לאסימון אין הרשאת Actions'); if(r.status !== 204 && r.status !== 200) throw new Error('הפעולה לא התחילה (' + r.status + ')');
-  RUN = {at: nowIso(), status: 'queued', task: task || '', wf: 'app.yml', act: inputs.action}; store(PFX + 'ריצה', JSON.stringify(RUN)); renderAll();
-}
-async function releaseAct(g){
-  const r = AGENT.release; if(!r) return; if(!tokenOk()) return toast('קודם מחברים את הסוכן (הגדרות ← 🔗 חיבור לסוכן)', {err: true});
-  if(g === 'relfix'){ const a = AGENT.answers.find(x => x.tid === r.tid), t = await ask('✏️ מה לתקן?', [{label: 'מה לשנות בגרסה הזו?', area: true, req: true}], {ok: '📱 שליחה', note: 'הסוכן ממשיך מהגרסה שמחכה'}); if(t) sendTask(t[0], a ? a.id : '', true); return; }
-  if(running()) return toast('יש ריצה באמצע. אפשר ללחוץ שוב כשהיא תסתיים', {err: true});
-  if(!await sure(g === 'rel' ? `לשחרר את גרסה ${r.v}?` : `לבטל את גרסה ${r.v}?`, g === 'rel' ? '🚀 לשחרר' : '🗑 לבטל', {note: g === 'rel' ? 'היא תוצע כעדכון לכל מי שמשתמש באפליקציה' : 'השינויים שבה יימחקו. האפליקציה תישאר כמו שהיא'})) return;
-  try{ await dispatchApp(g === 'rel' ? {action: 'release', sha: r.sha} : {action: 'drop'}); toast(g === 'rel' ? '🚀 הגרסה בדרך. בערך 10 דקות' : '🗑 מבטל…'); }catch(e){ toast(e.message || String(e), {err: true, ms: 7000}); }
-}
-async function bigPic(p){ const d = await picLoad(p); if(!d) return; ask('צילום מסך', [], {ok: 'סגירה', html: `<img src="${esc(d)}" alt="צילום מסך" style="width:100%;border-radius:12px">`}); document.querySelector('dialog.ask [data-no]')?.remove(); }
-async function dispatchRun(task){
-  const r = await gh('POST', ACT_URL('workflows/agent.yml/dispatches'), Object.assign({ref: ל.REPO.branch}, task ? {inputs: {task}} : {})); if(r.status === 404) throw new Error('אין עדיין סוכן במאגר, או שלאסימון אין הרשאת Actions'); if(r.status === 401 || r.status === 403) throw new Error('לאסימון אין הרשאת Actions'); if(r.status !== 204 && r.status !== 200) throw new Error('ההרצה לא התחילה (' + r.status + ')');
-  RUN = {at: nowIso(), status: 'queued', task: task || ''}; store(PFX + 'ריצה', JSON.stringify(RUN)); renderAll();
-}
-/** גיבוי לריצה הלילית: מ-06:00, אם לא הייתה ריצה היום, מפעילים פעם אחת */
-async function autoRun(){
-  const il = ל.localParts(Date.now(), ל.TZ_IL); if(!tokenOk() || SYNC_ERR || il.h < 6 || D.config.autoRunDay === il.date || running()) return; const last = AGENT.run?.at; if(last && ל.todayIL(Date.parse(last)) === il.date) return;
-  saveConfig({autoRunDay: il.date}, true);
-  try{ const x = ((await gh('GET', ACT_URL('workflows/agent.yml/runs?per_page=10'))).data?.workflow_runs || []).find(y => y.display_title !== 'משימה'); if(x && ל.todayIL(Date.parse(x.created_at)) === il.date) return; await dispatchRun(); toast('🤖 הסוכן לא רץ בלילה, אז הפעלתי אותו עכשיו'); }catch(e){}
-}
-async function runCheck(){
-  if(!tokenOk() || !running()) return;
-  try{ const x = (await gh('GET', ACT_URL(`workflows/${RUN.wf || 'agent.yml'}/runs?per_page=1`))).data?.workflow_runs?.[0];
-    if(x && Date.parse(x.created_at) >= Date.parse(RUN.at) - 12e4){ RUN = Object.assign({}, RUN, {status: x.status, conclusion: x.conclusion}); if(x.status === 'completed'){ const was = AGENT.run?.at, a0 = AGENT.answers[0]?.at || ''; await syncNow(); const got = (AGENT.answers[0]?.at || '') > a0; if(screen === 'agent' && got) $('ag-ans')?.scrollIntoView({block: 'nearest'}); toast(got && (RUN.task || x.conclusion !== 'success') ? '💬 הסוכן ענה' : x.conclusion === 'success' ? `✓ הסתיים${AGENT.run?.at !== was ? ': ' + nRec(AGENT.run?.n || 0) + ' חדשים' : ''}` : '⚠️ הריצה נכשלה. אפשר לנסות שוב', {err: x.conclusion !== 'success', ms: 7000}); } }
-    else if(Date.now() - Date.parse(RUN.at) > 3600e3) RUN.status = 'completed'; }catch(e){}
-  store(PFX + 'ריצה', JSON.stringify(RUN)); if(screen === 'agent') renderAgent();
-}
-setInterval(() => { if(!document.hidden && running()) runCheck(); }, 6e4);
-
-/* ---------- טופס הפרופיל: אותו טופס בפתיחה, בסוכן ובהגדרות ---------- */
 function profField(f){
   const v = PROF[f.k], opts = f.options || (f.k === 'cuisines' ? ל.axisOf('cuisine').cats.filter(c => c.key !== 'other').map(c => [c.key, c.ic + ' ' + c.name]) : null), lab = `<label>${esc(f.q)}</label>`, note = f.note ? `<div class="note">${esc(f.note)}</div>` : '', on = (k, c, t) => `<button type="button" data-pk="${f.k}" data-v="${esc(k)}" class="${c ? 'on' : ''}">${esc(t)}</button>`;
   if(f.type === 'text') return `<div class="field">${lab}<input data-pt="${f.k}" value="${esc(v)}" autocomplete="off" aria-label="${esc(f.q)}"></div>`;
@@ -1413,94 +1159,27 @@ const profForm = () => ל.PROFILE_FIELDS.map(profField).join('');
 function openProfile(){ $('pr-body').innerHTML = profForm(); $('dlg-profile').showModal(); }
 profWire($('pr-body'), () => { $('pr-body').innerHTML = profForm(); });
 
-/* =====================================================================
-   סנכרון עם המאגר הפרטי (GitHub Contents API). קריאה אחת של רשימת הקבצים, ומושכים רק מה שהשתנה
-   ===================================================================== */
 const SYNC_KEY = PFX + 'סנכרון';
-let SYNC = storeJson(SYNC_KEY, {}), syncBusy = null, syncT = null, SYNC_ERR = '';
-const tokenOk = () => !!store(TOK_KEY);
-async function gh(method, path, body){
-  const tok = store(TOK_KEY); if(!tok) throw new Error('הסוכן לא מחובר');
-  const url = /^https:/.test(path) ? path : ל.repoUrl(path) + (method === 'GET' ? '?ref=' + ל.REPO.branch + '&t=' + Date.now() : ''), headers = {Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json', 'X-GitHub-Api-Version': '2022-11-28'}, H = NATIVE ? window.Capacitor?.Plugins?.CapacitorHttp : null;
-  if(H){ const r = await H.request({url, method, headers, data: body}); let d = r.data; if(typeof d === 'string'){ try{ d = JSON.parse(d); }catch(e){} } return {status: r.status, data: d}; }
-  const r = await fetch(url, {method, headers, body: body ? JSON.stringify(body) : undefined, cache: 'no-store'}); return {status: r.status, data: await r.json().catch(() => null)};
-}
-const authErr = (r, w) => Object.assign(new Error(w ? `לאסימון אין הרשאת כתיבה ל-${ל.REPO.name} (Contents: Read and write)` : r === 404 ? `לאסימון אין גישה למאגר ${ל.REPO.name}` : 'האסימון לא תקין או שפג תוקפו'), {auth: true});
-async function ghGet(path){
-  const r = await gh('GET', path); if(r.status === 404) return null; if(r.status === 401 || r.status === 403) throw authErr(r.status); if(r.status !== 200 || !r.data) throw new Error('שגיאה ' + r.status);
-  let c = r.data.content; if(!c && r.data.size > 0 && r.data.git_url) c = (await gh('GET', r.data.git_url)).data?.content;   // קובץ מעל 1MB
-  return {text: ל.b64decode(c || ''), sha: r.data.sha};
-}
-async function ghPut(path, text, sha, msg){
-  const r = await gh('PUT', path, {message: msg, content: ל.b64encode(text), sha: sha || undefined, branch: ל.REPO.branch}); if(r.status === 409 || r.status === 422) throw Object.assign(new Error('התנגשות'), {conflict: true}); if([401, 403, 404].includes(r.status)) throw authErr(r.status, true); if(r.status !== 200 && r.status !== 201) throw new Error('השמירה נכשלה (' + r.status + ')'); return r.data?.content?.sha;
-}
-const AGENT_FILES = [['מתכונים', ל.recipesClean, c => { REC = c; }], ['סוכן', x => ל.agentClean(x, PID), c => { AGENT = c; ל.setAppCfg(c.app); }], ['מקורות', ל.sourcesClean, c => { SRC = c; }]];
-const PHONE_FILES = ['book', 'decs', 'notes', 'plan', 'shop'];
-const hash = s => { let h = 5381; for(let i = 0; i < s.length; i++) h = (h * 33 ^ s.charCodeAt(i)) | 0; return h + ':' + s.length; };
-const itemsKey = l => JSON.stringify(ל.fileOut(l, 0).items);
-function syncSoon(){ clearTimeout(syncT); if(tokenOk()) syncT = setTimeout(() => syncNow(), 4000); }
-function syncNow(manual){
-  if(!tokenOk()){ if(manual) toast('קודם מדביקים אסימון', {err: true}); return Promise.resolve(); }
-  return syncBusy || (syncBusy = syncRun(manual).finally(() => { syncBusy = null; }));
-}
-/** פעם אחת בכל מכשיר חדש: אדם חדש, או להמשיך כמי שכבר קיים (טלפון חדש) */
-let pickBusy = null, pickAsked = false;
-const pickPerson = () => pickBusy || (pickBusy = pickRun().finally(() => { pickBusy = null; }));
-async function pickRun(){
-  const r = await gh('GET', ל.PEOPLE); if(r.status === 401 || r.status === 403) throw authErr(r.status);
-  const ids = r.status === 200 && Array.isArray(r.data) ? r.data.map(x => x.name).filter(ל.validWho) : [], who = await Promise.all(ids.map(async id => { let n = ''; try{ n = JSON.parse((await ghGet(ל.personPath(id, 'פרופיל.json'))).text).name; }catch(e){} return {id, name: String(n || '').trim() || 'בלי שם'}; }));
-  const set = id => { PID = id; store(PFX + 'אדם', id); AGENT = ל.agentClean(storeJson(PFX + 'סוכן', null), PID); return id; }, fresh = () => set('p' + Math.random().toString(36).slice(2, 10).padEnd(8, '0'));
-  if(!who.length) return fresh(); pickAsked = true;
-  return new Promise(res => { let done = false; const fin = v => { done = true; res(v); };
-    sheet('מי משתמש במכשיר הזה?', [['➕ אדם חדש', () => fin(fresh())], ...who.map(w => [`👤 להמשיך כ${/^[א-ת]/.test(w.name) ? '' : '-'}${w.name}`, () => { PROF = Object.assign({}, PROF, {updatedAt: ''}); fin(set(w.id)); }])], {sub: 'לכל אחד ספר, העדפות וציונים משלו. המתכונים משותפים'});
-    $('dlg-ksheet').addEventListener('close', () => setTimeout(() => { if(!done) fin(''); }, 50), {once: true}); });
-}
+let SYNC = storeJson(SYNC_KEY, {}), syncBusy = null, SYNC_ERR = '', syncTry = 0;
+const syncSoon = () => {};
+const getJson = async u => { const r = await fetch(SITE + 'data/' + u, {cache: 'no-store'}); if(!r.ok) throw new Error('שגיאה ' + r.status); return r.json(); };
+function syncNow(manual){ return syncBusy || (syncBusy = syncRun(manual).finally(() => { syncBusy = null; })); }
 async function syncRun(manual){
+  syncTry = Date.now();
   try{
-    const ls = await gh('GET', ''); if(ls.status === 401 || ls.status === 403 || ls.status === 404) throw authErr(ls.status); if(!Array.isArray(ls.data)) throw new Error('שגיאה ' + ls.status);
-    if(!PID && ((!manual && pickAsked) || !await pickPerson())) throw Object.assign(new Error('לא נבחר מי משתמש במכשיר. לוחצים "סנכרון עכשיו"'), {auth: true});
-    const names = l => Object.fromEntries(l.map(f => [f.name.normalize('NFC'), f.sha])), sha = names(ls.data); if(!sha['מתכונים.json']) throw Object.assign(new Error('במאגר חסר מתכונים.json. ההקמה לא הושלמה'), {auth: true});
-    await Promise.all(AGENT_FILES.map(async ([n, clean, set]) => { if(!sha[n + '.json'] || sha[n + '.json'] === SYNC[n]) return; const f = await ghGet(n + '.json'); let raw = null; try{ raw = JSON.parse(f.text); }catch(e){} const c = raw && clean(raw); if(c){ set(c); _c = null; store(PFX + n, f.text); SYNC[n] = f.sha; } }));
-    if(sha[ל.LIB] && sha[ל.LIB] !== SYNC.lib) await syncLib(sha[ל.LIB]);
-    if(!SYNC.pf || SYNC.who !== PID || sha[ל.PEOPLE] !== SYNC.people){ const p = await gh('GET', `${ל.PEOPLE}/${PID}`); if(p.status !== 200 && p.status !== 404) throw new Error('שגיאה ' + p.status); SYNC.pf = p.status === 200 && Array.isArray(p.data) ? names(p.data) : {}; SYNC.people = sha[ל.PEOPLE] || ''; SYNC.who = PID; }
-    for(const name of PHONE_FILES){ await syncFile(ל.personPath(PID, FILES[name] + '.json'), SYNC.pf[FILES[name] + '.json'], name); SYNC.pf[FILES[name] + '.json'] = SYNC[name]; }
-    await syncProf(SYNC.pf['פרופיל.json']); SYNC.pf['פרופיל.json'] = SYNC.prof; await syncPics();
-    SYNC.at = nowIso(); SYNC_ERR = ''; store(SYNC_KEY, JSON.stringify(SYNC)); if(manual) toast('✓ מסונכרן'); _c = null; renderAll(); if(NATIVE) nativeSchedule(); askNew();
-  }catch(e){ store(SYNC_KEY, JSON.stringify(SYNC)); SYNC_ERR = navigator.onLine === false ? '' : e.message || String(e); if(manual || (e.auth && !SYNC.warned)) toast(navigator.onLine === false ? 'אין רשת. יסתנכרן כשיחזור החיבור' : '🔗 ' + SYNC_ERR, {err: true, ms: 6000}); SYNC.warned = !!e.auth; renderAll(); }
+    const ix = await getJson('index.json?t=' + Date.now()), files = (Array.isArray(ix?.files) ? ix.files : []).filter(n => /^[\w-]+\.json$/.test(n)); if(!files.length) throw new Error('הרשימה ריקה');
+    const old = new Set(allRecs().map(r => r.id)), libs = {};
+    for(const n of files){ if(LIBS[n]){ libs[n] = LIBS[n]; continue; } const raw = await getJson(n); if(!Array.isArray(raw?.items)) throw new Error('קובץ לא תקין'); libs[n] = ל.recipesClean(raw).items; await picDb('readwrite', s => s.put(JSON.stringify(raw), 'lib:' + n)); }
+    for(const n of Object.keys(LIBS)) if(!libs[n]){ delete LIBS[n]; picDb('readwrite', s => s.delete('lib:' + n)); }
+    Object.assign(LIBS, libs); SYNC = {libs: Object.fromEntries(files.map(n => [n, 1])), at: nowIso()}; SYNC_ERR = ''; store(SYNC_KEY, JSON.stringify(SYNC)); _c = null;
+    const add = allRecs().filter(r => !old.has(r.id)).length; if(add && old.size) toast(add === 1 ? '🍽️ נוסף מתכון חדש' : `🍽️ נוספו ${add} מתכונים חדשים`); else if(manual) toast('✓ הכול מעודכן');
+  }catch(e){ SYNC_ERR = navigator.onLine === false ? 'אין אינטרנט' : 'ההורדה לא הצליחה'; if(manual) toast(SYNC_ERR + '. אפשר לנסות שוב', {err: true}); }
+  renderAll(); if(NATIVE) nativeSchedule();
 }
-/** ספרייה: קובצי מתכונים ותיקים. מושכים רק קובץ שהשתנה */
-async function syncLib(tree){
-  const l = await gh('GET', ל.LIB); if(l.status !== 200 || !Array.isArray(l.data)) return; const was = SYNC.libs || {}, now = {};
-  for(const f of l.data.filter(x => /\.json$/.test(x.name))){ if(was[f.name] === f.sha && LIBS[f.name]){ now[f.name] = f.sha; continue; }
-    const t = await ghGet(ל.LIB + '/' + f.name); let raw = null; try{ raw = JSON.parse(t.text); }catch(e){} if(!raw) continue; LIBS[f.name] = ל.recipesClean(raw).items; await picDb('readwrite', s => s.put(t.text, 'lib:' + f.name)); now[f.name] = f.sha; }
-  SYNC.libs = now; SYNC.lib = tree; _c = null;
-}
-async function libLoad(){ let miss = false; for(const n of Object.keys(SYNC.libs || {})){ const t = await picDb('readonly', s => s.get('lib:' + n)); try{ LIBS[n] = ל.recipesClean(JSON.parse(t)).items; }catch(e){ miss = true; } } if(miss) SYNC.lib = ''; if(Object.keys(LIBS).length) changed(); }
-/** קובץ של הטלפון: ממזגים עם מה שבמאגר, וכותבים רק אם יש הבדל. התנגשות: עד 3 ניסיונות */
-async function syncFile(path, sha, name){
-  if(sha && sha === SYNC[name] && SYNC['h:' + name] === hash(itemsKey(D.file[name].items))) return;
-  for(let t = 0; t < 3; t++){
-    try{ const f = sha || t ? await ghGet(path) : null; let remote = null; try{ remote = f ? JSON.parse(f.text) : null; }catch(e){} const merged = ל.mergeById(D.file[name].items, remote?.items); let s = f?.sha;
-      if(itemsKey(merged) !== itemsKey(D.file[name].items)){ D.file[name] = {v: 1, items: merged}; persist(name); _c = null; }
-      if(!remote || itemsKey(merged) !== itemsKey(remote.items || [])) s = await ghPut(path, JSON.stringify(ל.fileOut(merged), null, 1), f?.sha, 'מהטלפון: ' + FILES[name]);
-      SYNC[name] = s; SYNC['h:' + name] = hash(itemsKey(D.file[name].items)); return;
-    }catch(e){ if(!e.conflict || t === 2) throw e; }
-  }
-}
-/** הפרופיל: המאוחר מנצח (טלפון ומחשב) */
-async function syncProf(sha){
-  if(sha && sha === SYNC.prof && SYNC.profAt === PROF.updatedAt) return;
-  for(let t = 0; t < 3; t++){ try{ const f = sha || t ? await ghGet(ל.personPath(PID, 'פרופיל.json')) : null; let r = null; try{ r = f && JSON.parse(f.text); }catch(e){} let s = f?.sha;
-      if(r && (r.updatedAt || '') > (PROF.updatedAt || '')){ PROF = ל.profileClean(r); store(PFX + 'פרופיל', JSON.stringify(PROF)); _c = null; } else if(!r || (PROF.updatedAt || '') > (r.updatedAt || '')) s = await ghPut(ל.personPath(PID, 'פרופיל.json'), JSON.stringify(PROF, null, 1), f?.sha, 'מהטלפון: פרופיל');
-      SYNC.prof = s; SYNC.profAt = PROF.updatedAt; return; }catch(e){ if(!e.conflict || t === 2) throw e; } }
-}
-async function syncPics(){ const l = storeJson(PFX + 'תמונות לשליחה', []); for(const p of l){ const d = await picLoad(p); if(d){ const r = await gh('PUT', p, {message: 'תמונה מהטלפון', content: d.split(',')[1], branch: ל.REPO.branch}); if(![200, 201, 422].includes(r.status)) return; } store(PFX + 'תמונות לשליחה', JSON.stringify(storeJson(PFX + 'תמונות לשליחה', []).filter(x => x !== p))); } }
-function syncAuto(){ if(tokenOk() && Date.now() - Date.parse(SYNC.at || 0) > 6e4) syncNow().then(autoRun, () => {}); }
-setInterval(() => { if(!document.hidden && Date.now() - Date.parse(SYNC.at || 0) > 115e3) syncAuto(); }, 3e4);
-/** שאלה חדשה מהסוכן: הודעה פעם אחת לכל שאלה */
-function askNew(){ const seen = storeJson(PFX + 'שאלות.הוצגו', []), q = ל.openQuestions(AGENT, NOTES()).filter(x => !seen.includes(x.id)); if(!q.length) return; store(PFX + 'שאלות.הוצגו', JSON.stringify([...seen, ...q.map(x => x.id)].slice(-50))); if(screen === 'agent' || screen === 'rec') return; toast('🤖 לסוכן יש שאלה', {btn: 'לענות', undo: () => { document.querySelectorAll('dialog[open]').forEach(d => d.close()); show('agent'); }}); }
+async function libLoad(){ for(const n of Object.keys(SYNC.libs || {})){ const t = await picDb('readonly', s => s.get('lib:' + n)); try{ LIBS[n] = ל.recipesClean(JSON.parse(t)).items; }catch(e){ SYNC.at = ''; } } if(Object.keys(LIBS).length) changed(); }
+function syncAuto(){ if(Date.now() - syncTry > 6e4 && (!SYNC.at || ל.todayIL(Date.parse(SYNC.at)) !== today() || Date.now() - Date.parse(SYNC.at) > 6 * 3600e3)) syncNow(); }
+setInterval(() => { if(!document.hidden) syncAuto(); }, 3e4);
 
-/* ---------- ערכת צבעים וגודל תצוגה ---------- */
 const ACCENTS = [['', 'כתום', '#C2410C', '#FB923C'], ['green', 'ירוק', '#15803D', '#4ADE80'], ['blue', 'כחול', '#1D4ED8', '#60A5FA'], ['purple', 'סגול', '#7E22CE', '#C084FC'], ['red', 'אדום', '#B91C1C', '#F87171'], ['gray', 'אפור', '#44403C', '#D6D3D1']];
 const SIZES = [['auto', 'לפי הטלפון'], ['90', '90%'], ['100', '100%'], ['115', '115%'], ['130', '130%']];
 const DARK_MQ = matchMedia('(prefers-color-scheme:dark)');
@@ -1511,13 +1190,10 @@ function applyTheme(){
 }
 DARK_MQ.addEventListener?.('change', () => applyTheme()); addEventListener('resize', () => applyTheme());
 
-/* =====================================================================
-   ניווט
-   ===================================================================== */
-const SCREENS = ['rec', 'cats', 'book', 'src', 'agent', 'prefs'], HOME_SCR = 'rec', NAV_FIXED = ['rec', 'prefs'];
+const SCREENS = ['rec', 'cats', 'book', 'prefs'], HOME_SCR = 'rec', NAV_FIXED = ['rec', 'prefs'];
 let screen = 'rec';
-const RENDER = {rec: renderRecs, cats: renderCats, book: renderBook, src: renderSrc, agent: renderAgent, prefs: () => renderPrefs()};
-const FAB = {rec: 'הוספה', book: 'מתכון חדש', src: 'מקור חדש'};
+const RENDER = {rec: renderRecs, cats: renderCats, book: renderBook, prefs: () => renderPrefs()};
+const FAB = {rec: 'הוספה', book: 'מתכון חדש'};
 function show(s){
   if(!SCREENS.includes(s)) s = HOME_SCR; if(SEL && s !== 'book') selEnd(); if(s === 'prefs' && screen !== 'prefs') pfPage = null; if(s === 'cats' && screen === 'cats') CT.cat = null;
   screen = s; for(const x of SCREENS) $('scr-' + x).hidden = x !== s; $('fab').hidden = !FAB[s]; $('fab').setAttribute('aria-label', FAB[s] || '');
@@ -1527,15 +1203,14 @@ function renderAll(){
   applyNav(); navBadges();
   try{ RENDER[screen](); renderDeck(); renderPlan(); renderShop(); if($('dlg-rec').open) renderRec(); if(DESK) renderDock(); }catch(e){ console.error(e); toast('שגיאה בתצוגה: ' + (e.message || e), {err: true}); }
 }
-/** מספר אדום: מתכונים שמחכים, "השבוע" שעוד לא הוכנו, שאלות פתוחות */
 function navBadges(){
-  const c = C(), n = {rec: ל.deckView(c.recs, DECS(), Object.assign({}, c.o, {cat: 'all'})).length, book: ל.weekLeft(BOOK()), agent: ל.openQuestions(AGENT, NOTES()).length + unread().length};
+  const c = C(), n = {rec: ל.deckView(c.recs, DECS(), Object.assign({}, c.o, {cat: 'all'})).length, book: ל.weekLeft(BOOK())};
   for(const k in n){ const b = document.querySelector(`#nav button[data-scr="${k}"]`); let i = b.querySelector('.nb'); if(!n[k]){ i?.remove(); continue; } if(!i){ i = document.createElement('span'); i.className = 'nb'; b.appendChild(i); } i.textContent = n[k] > 99 ? '99+' : n[k]; }
   document.querySelectorAll('[data-gear]').forEach(b => b.classList.toggle('upd', updAvail()));
 }
 $('nav').addEventListener('click', e => { const b = e.target.closest('button[data-scr]'); if(b) show(b.dataset.scr); });
-$('fab').onclick = () => screen === 'src' ? addSource() : screen === 'book' ? sheet('מתכון חדש', [['✏️ הוספה ידנית', () => editBook()], ['📋 הדבקת טקסט', () => pasteRecipe()], ['🔗 מקישור', () => linkRecipe()], ['📄 ממסמך', () => fileRecipe()]])
-  : sheet('הוספה', [['📋 הדבקת מתכון', () => pasteRecipe()], ['🔗 מקישור', () => linkRecipe()], ['📄 ממסמך', () => fileRecipe()], ['✏️ הוספה ידנית', () => editBook()], ['📥 הדבקה ממיוז', () => pasteInbox()], ['⏱ טיימר', () => newTimer()]]);
+$('fab').onclick = () => screen === 'book' ? sheet('מתכון חדש', [['✏️ הוספה ידנית', () => editBook()], ['📋 הדבקת טקסט', () => pasteRecipe()], ['🔗 מקישור', () => linkRecipe()], ['📄 ממסמך', () => fileRecipe()]])
+  : sheet('הוספה', [['📋 הדבקת מתכון', () => pasteRecipe()], ['🔗 מקישור', () => linkRecipe()], ['📄 ממסמך', () => fileRecipe()], ['✏️ הוספה ידנית', () => editBook()], ['⏱ טיימר', () => newTimer()]]);
 let DAY_NOW = today(); setInterval(() => { if(!document.hidden && today() !== DAY_NOW){ DAY_NOW = today(); changed(); } }, 3e4);
 const navButtons = () => [...document.querySelectorAll('#nav button[data-scr]')], navName = b => [...b.childNodes].filter(x => x.nodeType === 3).map(x => x.textContent).join('').trim();
 function navEdges(){ const n = $('navs'), max = n.scrollWidth - n.clientWidth, x = Math.abs(n.scrollLeft); n.classList.toggle('more-l', max - x > 2); n.classList.toggle('more-r', x > 2 && max > 2); }
@@ -1544,7 +1219,6 @@ function applyNav(){
   const order = D.config.navOrder || [], hidden = new Set(D.config.navHidden || []), key = JSON.stringify([order, [...hidden]]); if(key === applyNav.k) return; applyNav.k = key; const btns = navButtons();
   const idx = b => { const i = order.indexOf(b.dataset.scr); return b.dataset.scr === 'prefs' ? 999 : i < 0 ? 500 + SCREENS.indexOf(b.dataset.scr) : i; }; btns.sort((a, b) => idx(a) - idx(b)).forEach(b => { b.hidden = hidden.has(b.dataset.scr) && !NAV_FIXED.includes(b.dataset.scr); $('navs').appendChild(b); }); setTimeout(navEdges);
 }
-/* ---------- מחשב: קניות והשבוע בצד, גרירת מתכון ליום, מקשים בטינדר ---------- */
 function deskApply(){ DESK = !!DESK_MQ?.matches; document.documentElement.classList.toggle('desk', DESK); $('dock').hidden = !DESK; applyTheme(); renderAll(); }
 DESK_MQ?.addEventListener?.('change', deskApply);
 function renderDock(){ const foc = document.activeElement?.closest?.('#dock .addl'), v = $('dock').querySelector('.addl input')?.value || ''; $('dock').innerHTML = `<h2>🛒 רשימת הקניות</h2><div class="shp" style="margin-bottom:26px">${shopHtml(true)}</div><h2>📅 השבוע</h2>${ל.weekDays(ל.weekStart(today())).map(dayHtml).join('')}<div class="note">גוררים מתכון ליום</div>`; const i = $('dock').querySelector('.addl input'); i.value = v; if(foc) i.focus(); }
@@ -1554,7 +1228,6 @@ $('dock').addEventListener('dragover', e => { const d = e.target.closest('[data-
 $('dock').addEventListener('drop', e => { const d = e.target.closest('[data-day]'), t = e.dataTransfer.getData('text/plain'); if(!d || !t.startsWith('rid:')) return; e.preventDefault(); const b = item(t.slice(4))?.b || takeRec(t.slice(4), 'week'); if(b) setPlan(d.dataset.day, b.id); });
 document.addEventListener('keydown', e => { if(topLayer().id !== 'dlg-deck' || e.ctrlKey || e.metaKey) return; const k = {ArrowLeft: 'no', ArrowRight: 'yes', ArrowUp: 'save', ' ': 'skip', Backspace: 'undo'}[e.key]; if(k){ e.preventDefault(); if(document.querySelector(`.tacts [data-dk=${k}]`).disabled) return; deckBtn(k); } });
 
-/* ---------- עדכון מתוך האפליקציה: משווים את mevashlim-vNN שבאתר לגרסה שבפנים ---------- */
 const APP_BUILD = +window.APP_BUILD || 0; let updLive = +store(PFX + 'עדכון-באתר') || 0;
 const updAvail = () => !!(LOCAL && APP_BUILD && updLive > APP_BUILD);
 async function checkUpdate(manual){
@@ -1566,17 +1239,16 @@ async function checkUpdate(manual){
 }
 async function doUpdate(){
   const u = APK_URL + '&b=' + (updLive || Date.now()); if(!NATIVE) return openUrl(u); toast('מוריד את העדכון…', {ms: 9e4});
-  try{ const r = await NPhone.installApk({url: u}); if(r?.needPermission) return toast('צריך לאשר פעם אחת התקנת אפליקציות ל"מה מבשלים", לחזור וללחוץ שוב על עדכון', {ms: 9000}); document.querySelector('.toast')?.remove(); }catch(e){ toast('ההורדה לא הצליחה. פותח בדפדפן', {err: true}); openUrl(u); }
+  try{ const r = await NPhone.installApk({url: u}); if(r?.needPermission) return toast('צריך לאשר פעם אחת התקנת אפליקציות ל"מתכונים לכולם", לחזור וללחוץ שוב על עדכון', {ms: 9000}); document.querySelector('.toast')?.remove(); }catch(e){ toast('ההורדה לא הצליחה. פותח בדפדפן', {err: true}); openUrl(u); }
 }
 
-/* ---------- גיבוי, שחזור וייצוא. האסימון לא נכנס לגיבוי ---------- */
 async function backupNow(manual){ if(!LOCAL) return; try{ const r = await NPhone.backup({text: mirrorText(), file: `גיבוי-${today()}.json`}); store(PFX + 'גיבוי', nowIso()); if(manual) toast('✓ גובה ' + (r?.where || '')); }catch(e){ if(manual) toast('הגיבוי נכשל: ' + (e.message || e), {err: true}); } }
 function backupDaily(){ if(LOCAL && !NEW_USER && (store(PFX + 'גיבוי') || '').slice(0, 10) !== nowIso().slice(0, 10)) backupNow(); }
 async function shareBackup(){ const f = `גיבוי-מה-מבשלים-${today()}.json`; if(!LOCAL) return exportBlob(f, new TextEncoder().encode(mirrorText()), 'application/json'); await backupNow(); NPhone.shareBackup({file: f}).catch(e => toast(e.message || String(e), {err: true})); }
 function restoreBackup(){
   pickFile('application/json,.json', async ([f]) => { let m = null; try{ m = JSON.parse(await f.text()); }catch(e){} if(!m || m.app !== APP_ID || !m.data || typeof m.data !== 'object') return toast('זה לא קובץ גיבוי של "מה מבשלים"', {err: true});
-    if(!await sure(`לשחזר את הגיבוי מ-${ל.dm(m.at || nowIso())}?`, 'שחזור', {note: 'מה שבטלפון עכשיו יוחלף'})) return; const tok = store(TOK_KEY);
-    localStorage.clear(); for(const [k, v] of Object.entries(m.data)) if(k.startsWith(PFX) && k !== TOK_KEY) localStorage.setItem(k, v); store(PFX + 'הוכנס', store(PFX + 'הוכנס') || nowIso()); store(SYNC_KEY, null); if(tok) store(TOK_KEY, tok); await mirrorNow(); location.reload(); });
+    if(!await sure(`לשחזר את הגיבוי מ-${ל.dm(m.at || nowIso())}?`, 'שחזור', {note: 'מה שבטלפון עכשיו יוחלף'})) return; 
+    localStorage.clear(); for(const [k, v] of Object.entries(m.data)) if(k.startsWith(PFX)) localStorage.setItem(k, v); store(PFX + 'הוכנס', store(PFX + 'הוכנס') || nowIso()); store(SYNC_KEY, null); await mirrorNow(); location.reload(); });
 }
 function exportBlob(name, u8, mime){
   if(NATIVE){ let s = ''; for(let i = 0; i < u8.length; i += 8192) s += String.fromCharCode(...u8.subarray(i, i + 8192)); return NPhone.exportFile({name, mime, b64: btoa(s)}).then(r => toast(r?.downloads ? '✓ נשמר בהורדות' : '✓ נשמר')).catch(e => toast(e.message || String(e), {err: true})); }
@@ -1584,7 +1256,6 @@ function exportBlob(name, u8, mime){
 }
 const XL = 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
 const exportBook = () => exportBlob(`הספר-שלי-${today()}.xlsx`, ל.makeXlsx([{name: 'הספר שלי', rows: ל.bookRows(BOOK(), C().byId)}]), XL), exportRecs = () => exportBlob(`מתכונים-${today()}.xlsx`, ל.makeXlsx([{name: 'מתכונים', rows: ל.recipeRows(C().recs, DECS(), C().o)}]), XL);
-/* ---------- ספר מתכונים ל-PDF: שחור-לבן, בלי תמונות, תוכן עניינים לפי קטגוריה ---------- */
 const BOOK_W = 688, BOOK_H = 1010;   // A4 פחות שוליים (14 מ"מ), בפיקסלים
 const bookSub = x => /[:：]\s*$/.test(x);
 function bookSize(r){
@@ -1646,7 +1317,6 @@ const BOOK_CSS = `
   .nt{margin-top:1em;border-right:4px solid #111;padding:.2em .9em;break-inside:avoid}.nt p{margin:0}.nt h3{border:0}
   .mine{margin-top:1.4em;break-inside:avoid}.mine h3{color:#555;border-color:#999}
   .mine i{display:block;height:2.1em;border-bottom:1px solid #bbb}`;
-/** ממדים: לכל מתכון, העיצוב וגודל האות הגדולים ביותר שנכנסים לדף אחד (או לשניים). */
 async function bookFit(items){
   const fr = document.createElement('iframe');
   fr.style.cssText = `position:fixed;left:-99999px;top:0;width:${BOOK_W + 40}px;height:2000px;border:0;visibility:hidden`;
@@ -1678,7 +1348,6 @@ async function bookFit(items){
   return out;
 }
 
-/** מתכון שלנו ← הצורה שהספר המודפס מצייר */
 const bookPrint = r => ({title: ל.titleOf(r), ingredients: ל.dropEmptySubs(r.ingredients || []).map(ל.ingText), steps: ל.dropEmptySubs(r.steps || []), notes: r.notes || '', prep: r.prep ? ל.durText(r.prep) : '', total: r.total ? ל.durText(r.total) : '', servings: r.serves || '', level: ל.levelName(r.level) || '', desc: ''});
 async function recipesHtml(statuses){
   const by = C().byId, list = live(BOOK()).filter(b => statuses.includes(b.status)).map(b => ל.bookRecipe(b, by)).sort((a, b) => ל.titleOf(a).localeCompare(ל.titleOf(b), 'he')), cats = ל.axisOf('type').cats.map(c => c.key), items = [];
@@ -1695,7 +1364,6 @@ async function exportPdf(){
   const v = await ask('📕 ספר מתכונים ל-PDF', [], {ok: 'יצירה', note: 'אילו מתכונים להכניס?', html: have.map(s => `<label class="sw"><span>${s.ic} ${s.name} (${n[s.k]})</span><input type="checkbox" role="switch" data-bs="${s.k}"${s.k === 'fail' ? '' : ' checked'}></label>`).join(''), read: d => [...d.querySelectorAll('[data-bs]:checked')].map(x => x.dataset.bs)});
   if(!v) return; if(!v.length) return toast('לא נבחרו מתכונים'); toast('מסדר את הספר…'); return printDoc(await recipesHtml(v), 'ספר מתכונים');
 }
-/** הדפסה / שמירה כ-PDF: באפליקציה מסך ההדפסה של אנדרואיד, בדפדפן חלון ההדפסה. */
 async function printDoc(html, name){
   window.__lastExport = {name, html};
   if(NPhone?.printHtml){
@@ -1707,9 +1375,6 @@ async function printDoc(html, name){
   fr.srcdoc = html; fr.onload = () => { try{ fr.contentWindow.print(); }catch(e){} setTimeout(() => fr.remove(), 60e3); };
 }
 
-/* =====================================================================
-   אנדרואיד: תזכורת ערב, תזכורת שישי, שעון מעורר לטיימרים
-   ===================================================================== */
 function reminders(now){
   const out = [], c = C(), n = ל.deckView(c.recs, DECS(), Object.assign({}, c.o, {cat: 'all'})).length, tr = ל.bookCounts(BOOK()).try;
   for(let k = 0; k < 14; k++){ const d = ל.addDays(today(), k);
@@ -1738,24 +1403,17 @@ async function nativeInit(){
   await events(); document.addEventListener('visibilitychange', () => { if(!document.hidden) events(); }); nativeSchedule();
 }
 
-/* =====================================================================
-   הגדרות: תפריט נושאים, כל נושא בדף משלו, וחיפוש שסורק את כולם
-   ===================================================================== */
 let pfPage = null;
 const sw = (k, t, s) => `<label class="sw"><span>${esc(t)}${s ? `<small>${esc(s)}</small>` : ''}</span><input type="checkbox" role="switch" data-sp="${k}"${pref(k) ? ' checked' : ''}></label>`;
 function prefRow(k){ const p = ל.PREFS.find(x => x.k === k), v = pref(k); if(p.type === 'toggle') return sw(k, p.label); if(p.type === 'choice') return `<div class="field"><label>${esc(p.label)}</label>${optRow('sp:' + k, p.options, v)}</div>`; return `<div class="field"><label for="sp-${k}">${esc(p.label)}</label><input id="sp-${k}" data-sp="${k}" type="${p.type}" value="${esc(v)}"></div>`; }
 const optRow = (k, l, v) => `<div class="opts">${l.map(([o, n]) => `<button type="button" data-o="${esc(k)}" data-v="${esc(o)}" class="${String(v) === String(o) ? 'on' : ''}">${esc(n)}</button>`).join('')}</div>`;
 const act = (k, t, c) => `<button type="button" class="btn ${c || ''}" data-p="${k}">${t}</button>`, field = (t, h) => `<div class="field"><label>${esc(t)}</label>${h}</div>`;
-const connState = () => !tokenOk() ? ['⚪', 'לא מחובר'] : SYNC_ERR ? ['🟠', 'מחובר חלקית'] : ['🟢', 'מחובר'];
 const PAGES = [
-  ['conn', '🔗', 'חיבור לסוכן', () => connState().join(' ') + (SYNC.at && tokenOk() ? ' · ' + whenText(SYNC.at) : ''), () => `<div class="more-row" style="box-shadow:none;padding:6px 0"><span class="i">${connState()[0]}</span><span class="b"><span class="t">${connState()[1]}</span><span class="s">${esc(SYNC_ERR || (SYNC.at && tokenOk() ? 'סנכרון אחרון: ' + whenText(SYNC.at) : 'האסימון מחבר את האפליקציה למאגר הפרטי'))}</span></span></div>
-    ${PID && tokenOk() ? `<div class="note">👤 ${esc(PROF.name || 'בלי שם')}: הספר, ההעדפות והציונים במכשיר הזה הם רק שלך. המתכונים משותפים</div>` : ''}
-    <div class="field"><label for="co-tok">אסימון גישה (נשמר רק כאן, לא בגיבוי)</label><input id="co-tok" type="password" autocomplete="off" dir="ltr" placeholder="${tokenOk() ? '•••••••• מחובר' : 'github_pat_…'}"></div><div class="btns">${act('tok', '🔗 חיבור', 'primary')}${tokenOk() ? act('sync', '🔄 סנכרון עכשיו') + act('out', 'ניתוק', 'del') : ''}</div>
-    <div class="note">אסימון מסוג Fine-grained, רק על ${ל.REPO.name}, עם שתי הרשאות: Contents ו-Actions (קריאה וכתיבה).</div>`],
+  ['conn', '🔄', 'עדכון המתכונים', () => SYNC.at ? 'עודכן ' + whenText(SYNC.at) : SYNC_ERR || 'עוד לא עודכן', () => `<div class="note">מתכונים חדשים יורדים לבד פעם ביום. הספר, ההעדפות, התכנון והקניות נשמרים רק בטלפון הזה.</div><div class="note">${SYNC.at ? 'עדכון אחרון: ' + whenText(SYNC.at) : ''}${SYNC_ERR ? ' · ' + esc(SYNC_ERR) : ''}</div><div class="btns">${act('sync', '🔄 בדיקה עכשיו', 'primary')}</div>`],
   ['recs', '🍽️', 'מתכונים ותזכורות', () => 'תזכורת ערב ' + (pref('eveningOn') ? pref('eveningAt') : 'כבויה'), () => ['eveningOn', 'eveningAt', 'planOn', 'planAt', 'askReason', 'showEmpty'].map(prefRow).join('') + profField(ל.PROFILE_FIELDS.find(f => f.k === 'serves')) + (NATIVE ? '' : '<div class="note">התזכורות עובדות רק באפליקציה שבטלפון</div>')],
   ['prof', '🥘', 'פרופיל טעם', () => 'מה אוהבים, אלרגיות, זמן, ציוד', () => profForm()],
   ['score', '★', 'חישוב הציון', () => 'מה חשוב לך בציון של מתכון', () => `<div class="note">הציון הוא בעיקר פופולריות: לייקים, תגובות, ודירוג הגולשים באתרים. השאר משלים אותו. כאן קובעים כמה כל נושא נחשב, והציון מתעדכן מיד. מתכון לא ברור או לא טוב לא נכנס בכלל.</div>` + ל.CRITERIA.map(c => field(c.ic + ' ' + c.name, optRow('w:' + c.k, ל.WEIGHTS, PROF.w[c.k]))).join('') + `<div class="btns">${act('wreset', '↺ ברירת מחדל')}</div>`
-    + (l => l.length ? `<h2 class="sec-h">הציון הכי גבוה עכשיו</h2>${l.map(x => lrow(x)).join('')}` : '<div class="note">עוד אין ציונים. הסוכן ייתן בריצה הבאה</div>')(C().items.filter(x => x.pts).sort((a, b) => b.pts - a.pts).slice(0, 3))],
+    + (l => l.length ? `<h2 class="sec-h">הציון הכי גבוה עכשיו</h2>${l.map(x => lrow(x)).join('')}` : '<div class="note">עוד אין ציונים</div>')(C().items.filter(x => x.pts).sort((a, b) => b.pts - a.pts).slice(0, 3))],
   ['look', '🎨', 'תצוגה ולשוניות', () => ({system: 'לפי הטלפון', light: 'בהיר', dark: 'כהה'})[D.config.theme || 'system'], () => field('מראה: בהיר / כהה', optRow('theme', [['system', 'לפי הטלפון'], ['light', 'בהיר'], ['dark', 'כהה']], D.config.theme || 'system')) + field('גודל תצוגה', optRow('size', SIZES, D.config.size || 'auto'))
     + field('צבע ראשי', `<div class="sws">${ACCENTS.map(a => `<button type="button" data-o="accent" data-v="${a[0]}" style="background:${a[2]}" class="${(D.config.accent || '') === a[0] ? 'on' : ''}" aria-label="${a[1]}"></button>`).join('')}</div>`)
     + field('סדר הלשוניות והסתרה', navButtons().map((b, i, l) => { const k = b.dataset.scr, h = (D.config.navHidden || []).includes(k); return `<div class="navrow"><span style="${h ? 'opacity:.45' : ''}">${esc(navName(b))}</span>${NAV_FIXED.includes(k) ? '' : `<button type="button" class="btn" data-hide="${k}" aria-label="${h ? 'הצגת' : 'הסתרת'} ${esc(navName(b))}">${h ? '👁' : '🙈'}</button>`}${k === 'prefs' ? '' : `<button type="button" class="btn" data-mv="${i}" data-by="-1" aria-label="למעלה"${i ? '' : ' disabled'}>▲</button><button type="button" class="btn" data-mv="${i}" data-by="1" aria-label="למטה"${i < l.length - 2 ? '' : ' disabled'}>▼</button>`}</div>`; }).join(''))
@@ -1763,8 +1421,8 @@ const PAGES = [
   ['behav', '⚙️', 'התנהגות', () => 'רטט, יציאה, מסך דולק', () => ['haptic', 'exitAsk', 'cookAwake'].map(prefRow).join('')],
   ['sound', '🔊', 'צלילים', () => SOUNDS.find(s => s[0] === sndNow())?.[1] || '', () => field('צליל טיימר', optRow('timerSound', SOUNDS.map(s => [s[0], s[1]]), sndNow())) + field('עוצמה', optRow('timerVol', VOLS, volNow())) + `<div class="btns">${act('play', '▶ השמעה')}</div>${NATIVE ? '<div class="note">כאן נשמע צליל דומה. הטיימר עצמו מצלצל כשעון מעורר</div>' : ''}`],
   NATIVE && ['phone', '📱', 'טלפון והרשאות', () => 'התראות, שעון מעורר', () => '<div data-perms></div><div class="btns">' + act('appinfo', '⚙️ פרטי האפליקציה') + act('testn', '🔔 התראת בדיקה') + '</div>'],
-  ['data', '📤', 'ייצוא וגיבוי', () => 'גיבוי, אקסל, ספר PDF', () => `<div class="btns col">${LOCAL ? act('backup', '💾 גיבוי עכשיו') : ''}${act('share', '📤 שיתוף גיבוי')}${act('restore', '♻️ שחזור מגיבוי')}${act('xbook', '📊 הספר לאקסל')}${act('xrec', '📊 מתכונים לאקסל')}${act('pdf', '📕 ספר מתכונים ל-PDF')}</div><div class="note">${LOCAL ? 'גיבוי אוטומטי פעם ביום. ' + (store(PFX + 'גיבוי') ? 'אחרון: ' + whenText(store(PFX + 'גיבוי')) + '. ' : '') : ''}האסימון לא נכנס לגיבוי</div>`],
-  ['about', 'ℹ️', 'גרסאות', () => updAvail() ? '🔴 יש גרסה חדשה' : APP_BUILD ? 'גרסה ' + APP_BUILD : NATIVE ? '' : 'אתר', () => `<h2 class="sec-h">🍲 ${APP_NAME}</h2><div class="note">${APP_BUILD ? 'גרסה ' + APP_BUILD : 'גרסת האתר'}${updAvail() ? ` · יש חדשה: ${updLive}` : ''}\n${C().recs.length} מתכונים · ${ל.bookCounts(BOOK()).all} בספר · ${SRC.items.length} מקורות</div><div class="btns">${LOCAL && APP_BUILD ? act(updAvail() ? 'upd' : 'updchk', updAvail() ? '⬇️ עדכון גרסה' : '🔄 בדיקת עדכון', updAvail() ? 'primary' : '') : ''}${NATIVE ? act('apk', '📦 התקנה מחדש') : ''}</div><div class="note">גופן: Rubik (OFL)</div>`],
+  ['data', '📤', 'ייצוא וגיבוי', () => 'גיבוי, אקסל, ספר PDF', () => `<div class="btns col">${LOCAL ? act('backup', '💾 גיבוי עכשיו') : ''}${act('share', '📤 שיתוף גיבוי')}${act('restore', '♻️ שחזור מגיבוי')}${act('xbook', '📊 הספר לאקסל')}${act('xrec', '📊 מתכונים לאקסל')}${act('pdf', '📕 ספר מתכונים ל-PDF')}</div><div class="note">${LOCAL ? 'גיבוי אוטומטי פעם ביום. ' + (store(PFX + 'גיבוי') ? 'אחרון: ' + whenText(store(PFX + 'גיבוי')) + '. ' : '') : ''}</div>`],
+  ['about', 'ℹ️', 'גרסאות', () => updAvail() ? '🔴 יש גרסה חדשה' : APP_BUILD ? 'גרסה ' + APP_BUILD : NATIVE ? '' : 'אתר', () => `<h2 class="sec-h">🍲 ${APP_NAME}</h2><div class="note">${APP_BUILD ? 'גרסה ' + APP_BUILD : 'גרסת האתר'}${updAvail() ? ` · יש חדשה: ${updLive}` : ''}\n${C().recs.length} מתכונים · ${ל.bookCounts(BOOK()).all} בספר</div><div class="btns">${LOCAL && APP_BUILD ? act(updAvail() ? 'upd' : 'updchk', updAvail() ? '⬇️ עדכון גרסה' : '🔄 בדיקת עדכון', updAvail() ? 'primary' : '') : ''}${NATIVE ? act('apk', '📦 התקנה מחדש') : ''}</div><div class="note">גופן: Rubik (OFL)</div>`],
 ].filter(Boolean);
 $('pf-pages').innerHTML = PAGES.map(p => `<div class="card" data-pg="${p[0]}" hidden></div>`).join('');
 const pageBox = k => $('pf-pages').querySelector(`[data-pg=${k}]`);
@@ -1776,7 +1434,7 @@ function renderPrefs(){
 }
 function pfGo(k){ pfPage = k; $('pf-q').value = ''; renderPrefs(); scrollTo(0, 0); }
 $('pf-back').onclick = () => pfGo(null); $('pf-menu').onclick = e => { const b = e.target.closest('[data-go]'); if(b) pfGo(b.dataset.go); };
-const PF_ALIAS = {score: 'ציון דירוג משקל ai', conn: 'טוקן token סנכרון מאגר גיטהאב github', recs: 'התראה התראות בוקר ערב', look: 'לילה ערכת נושא theme dark סרגל זום גופן', sound: 'ווליום רעש צלצול', data: 'excel backup ייבוא', about: 'עדכון update'};
+const PF_ALIAS = {score: 'ציון דירוג משקל ai', conn: 'סנכרון הורדה חדשים', recs: 'התראה התראות בוקר ערב', look: 'לילה ערכת נושא theme dark סרגל זום גופן', sound: 'ווליום רעש צלצול', data: 'excel backup ייבוא', about: 'עדכון update'};
 const PF_SEL = '.field > label, .sw > span, button[data-p], h2';
 function pfFind(q){
   const out = []; for(const [k, i, t, , html] of PAGES){ const box = pageBox(k); box.innerHTML = html(); if(ל.fuzzyHit(q, t + ' ' + (PF_ALIAS[k] || ''))) out.push({k, i, t, n: -1, s: ''}); box.querySelectorAll(PF_SEL).forEach((el, n) => { const own = el.childNodes[0]?.textContent.trim() || el.textContent.trim(), extra = el.matches('.field > label') ? [...el.parentNode.querySelectorAll('.opts button')].map(b => b.textContent).join(' ') : el.textContent; if(own && ל.fuzzyHit(q, own + ' ' + extra)) out.push({k, i, t: own, n, s: t}); }); } return out.slice(0, 30);
@@ -1791,14 +1449,12 @@ $('pf-pages').addEventListener('click', async e => {
   if(o){ const k = o.dataset.o, v = o.dataset.v; saveConfig(k.startsWith('sp:') ? {[k.slice(3)]: +v || v} : {[k]: v}); if(/^timer/.test(k)){ unlockAudio(); beep(1); } return; }
   if(h){ const s = new Set(D.config.navHidden || []); s.has(h.dataset.hide) ? s.delete(h.dataset.hide) : s.add(h.dataset.hide); const c = {navHidden: [...s]}; if(s.has(D.config.startScreen)) c.startScreen = HOME_SCR; return saveConfig(c); }
   if(m){ const ids = navButtons().map(b => b.dataset.scr), i = +m.dataset.mv, j = i + +m.dataset.by; [ids[i], ids[j]] = [ids[j], ids[i]]; return saveConfig({navOrder: ids}); }
-  if(p === 'tok'){ const t = $('co-tok').value.trim(); if(!t) return $('co-tok').focus(); $('co-tok').value = ''; $('co-tok').blur(); store(TOK_KEY, t); SYNC = {}; SYNC_ERR = ''; await syncNow(true); return renderPrefs(); }
-  if(p === 'sync') return syncNow(true); if(p === 'out'){ if(await sure('לנתק את הסוכן?', 'ניתוק', {note: 'כל מה שבטלפון נשאר'})){ store(TOK_KEY, null); SYNC_ERR = ''; renderPrefs(); } return; }
+  if(p === 'sync') return syncNow(true);
   if(p === 'play'){ unlockAudio(); beep(2); } if(p === 'backup') backupNow(true); if(p === 'share') shareBackup(); if(p === 'restore') restoreBackup(); if(p === 'xbook') exportBook(); if(p === 'xrec') exportRecs(); if(p === 'pdf') exportPdf(); if(p === 'updchk') checkUpdate(true); if(p === 'upd') doUpdate(); if(p === 'apk') openUrl(APK_URL);
   if(p === 'appinfo') NAlarm.openSettings({what: 'app'}).catch(() => {}); if(p === 'testn') NLN.schedule({notifications: [{id: intId('בדיקה'), title: 'מה מבשלים הערב? 🍲', body: 'ככה נראית תזכורת', channelId: 'evening', smallIcon: 'ic_stat_notify', schedule: {at: new Date(Date.now() + 1000)}}]}).catch(() => {});
 });
 for(const k of ['prof', 'recs']) profWire(pageBox(k), () => renderPrefs());
 
-/* ---------- הרשאות: פעם אחת בפתיחה, ואחר כך רק בהגדרות ---------- */
 async function permRows(box){
   let nt = '', al = {}; try{ nt = (await NLN.checkPermissions())?.display; }catch(e){} try{ al = await NAlarm.status() || {}; }catch(e){}
   const row = (i, t, s, ok, k) => `<div class="it"><span style="font-size:22px">${i}</span><span class="b"><span class="t">${t}</span><span class="s">${ok ? '✓ מאושר' : '✗ ' + s}</span></span>${ok ? '' : `<button type="button" data-perm="${k}">אישור</button>`}</div>`;
@@ -1808,26 +1464,21 @@ async function permRows(box){
 document.addEventListener('visibilitychange', () => { if(!document.hidden && NATIVE) setTimeout(() => document.querySelectorAll('[data-perms]').forEach(b => { if(b.offsetParent) permRows(b); }), 500); });
 async function permsSetup(){ if(!NATIVE || store(PFX + 'הרשאות.הוצג')) return; store(PFX + 'הרשאות.הוצג', nowIso()); await ask('🔐 הרשאות', [], {ok: 'סיום', note: 'כדי שהתזכורת והטיימר יעבדו. אפשר לשנות אחר כך בהגדרות', html: '<div data-perms></div>', init: d => { d.querySelector('[data-no]').remove(); permRows(d.querySelector('[data-perms]')); }}); nativeSchedule(); }
 
-/* =====================================================================
-   פתיחה ראשונה: שאלון קצר שממלא את הפרופיל, חיבור לסוכן, הרשאות
-   ===================================================================== */
 let OB = 0; const OB_N = 9;
 function onbDraw(){
-  const last = OB > OB_N, q = OB > 0 && !last, fs = ל.PROFILE_FIELDS.filter(f => f.w === OB);
-  $('o-body').innerHTML = !OB ? `<div class="mid" style="text-align:center"><img src="icon-192.png" width="120" height="120" alt="" style="border-radius:28px;margin:0 auto 18px"><h2 style="font-size:30px">מה מבשלים</h2><div class="note" style="font-size:16px">הסוכן מוצא מתכונים, ואתה בוחר</div></div><div class="btns col"><button type="button" class="btn primary" data-ob="next">✨ התחלה</button><button type="button" class="btn" data-ob="key">🔗 כבר יש לי מפתח</button><button type="button" class="btn" data-ob="restore">♻️ שחזור מגיבוי</button></div>`
-    : `<div class="dots" aria-label="שלב ${OB} מתוך ${OB_N + 1}">${Array.from({length: OB_N + 1}, (_, i) => `<i class="${i + 1 === OB ? 'on' : ''}"></i>`).join('')}</div><div class="mid">${q ? fs.map(profField).join('') : `<h2>🔗 חיבור לסוכן</h2><div class="note">האסימון מחבר למאגר המתכונים, ונשמר רק בטלפון הזה. אפשר גם אחר כך, בהגדרות</div><div class="field"><label for="ob-tok">אסימון</label><input id="ob-tok" type="password" autocomplete="off" dir="ltr" placeholder="github_pat_…"></div>`}</div>
-      <div class="btns">${q ? '<button type="button" class="btn" data-ob="skip">דילוג</button><button type="button" class="btn primary" data-ob="next">הבא ›</button>' : '<button type="button" class="btn" data-ob="end">אחר כך</button><button type="button" class="btn primary" data-ob="conn">חיבור</button>'}</div>`;
+  const q = OB > 0, fs = ל.PROFILE_FIELDS.filter(f => f.w === OB);
+  $('o-body').innerHTML = !OB ? `<div class="mid" style="text-align:center"><img src="icon-192.png" width="120" height="120" alt="" style="border-radius:28px;margin:0 auto 18px"><h2 style="font-size:30px">מתכונים לכולם</h2><div class="note" style="font-size:16px">מתכונים חדשים כל יום, והבחירה שלך</div></div><div class="btns col"><button type="button" class="btn primary" data-ob="next">✨ התחלה</button><button type="button" class="btn" data-ob="restore">♻️ שחזור מגיבוי</button></div>`
+    : `<div class="dots" aria-label="שלב ${OB} מתוך ${OB_N}">${Array.from({length: OB_N}, (_, i) => `<i class="${i + 1 === OB ? 'on' : ''}"></i>`).join('')}</div><div class="mid">${fs.map(profField).join('')}</div>
+      <div class="btns"><button type="button" class="btn" data-ob="skip">דילוג</button><button type="button" class="btn primary" data-ob="next">${OB === OB_N ? 'סיום' : 'הבא ›'}</button></div>`;
 }
 function onbBack(){ if(OB > 0){ OB--; onbDraw(); } }
-function onbEnd(tok){
-  store(PFX + 'הוכנס', nowIso()); NEW_USER = false; mirrorReady = true; saveConfig({}); $('dlg-onboard').close(); show(HOME_SCR); const go = async () => { await permsSetup(); if(!C().recs.length && tokenOk() && !SYNC_ERR && await sure('עוד אין מתכונים. להריץ את הסוכן עכשיו?', '▶ הרצה', {no: 'בלילה', note: 'בערך 20 דקות'})) runNow(); };
-  if(tok){ store(TOK_KEY, tok); SYNC = {}; syncNow(true).then(go); } else go();
+function onbEnd(){
+  store(PFX + 'הוכנס', nowIso()); NEW_USER = false; mirrorReady = true; saveConfig({}); $('dlg-onboard').close(); show(HOME_SCR); permsSetup(); syncNow();
 }
 profWire($('o-body'), onbDraw);
-$('o-body').addEventListener('click', e => { const k = e.target.closest('[data-ob]')?.dataset.ob; if(!k) return; if(k === 'restore') return restoreBackup(); if(k === 'end') return onbEnd(); if(k === 'key'){ OB = OB_N + 1; onbDraw(); return; } if(k === 'conn'){ const t = $('ob-tok').value.trim(); return t ? onbEnd(t) : $('ob-tok').focus(); } if(k === 'next'){ const i = $('o-body').querySelector('[data-pt]'); if(i) saveProf({[i.dataset.pt]: i.value.trim()}, true); } OB++; onbDraw(); $('dlg-onboard').scrollTop = 0; });
+$('o-body').addEventListener('click', e => { const k = e.target.closest('[data-ob]')?.dataset.ob; if(!k) return; if(k === 'restore') return restoreBackup(); if(k === 'next'){ const i = $('o-body').querySelector('[data-pt]'); if(i) saveProf({[i.dataset.pt]: i.value.trim()}, true); } if(OB >= OB_N) return onbEnd(); OB++; onbDraw(); $('dlg-onboard').scrollTop = 0; });
 $('dlg-onboard').addEventListener('cancel', e => e.preventDefault());
 
-/* ---------- אתחול ---------- */
 if(!store(CFG_KEY)) store(CFG_KEY, JSON.stringify(D.config));
 DESK = !!DESK_MQ?.matches; show(SCREENS.includes(location.hash.slice(1)) ? location.hash.slice(1) : D.config.startScreen || HOME_SCR); deskApply();
 document.documentElement.classList.remove('booting');
@@ -1836,8 +1487,8 @@ nativeInit(); tick(); libLoad().finally(() => setTimeout(syncAuto, 1200));
 if(LOCAL){ setTimeout(() => checkUpdate(), 2500); backupDaily(); }
 else if(!NATIVE && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 document.addEventListener('visibilitychange', () => {
-  if(document.hidden){ mirrorNow(); clearTimeout(syncT); if(tokenOk()) syncNow(); return; }
-  renderAll(); tick(); syncAuto(); if($('dlg-cook').open) awake(true); if(running()) runCheck(); if(LOCAL){ checkUpdate(); backupDaily(); }
+  if(document.hidden){ mirrorNow(); return; }
+  renderAll(); tick(); syncAuto(); if($('dlg-cook').open) awake(true); if(LOCAL){ checkUpdate(); backupDaily(); }
 });
 addEventListener('online', () => syncAuto());
 </script>
