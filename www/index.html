@@ -425,7 +425,7 @@ html.desk #dlg-rec .rp-foot{position:sticky}html.desk #dlg-rec{padding-bottom:0}
   <div class="btns col"><button class="btn primary" id="tmr-next" type="button"></button></div>
   <div class="btns"><button class="btn del" id="tmr-cancel" type="button">ביטול הטיימר</button><button class="btn" id="tmr-plus" type="button">+1 דקה</button><button class="btn" id="tmr-close" type="button">סגירה</button></div></div></dialog>
 <dialog id="dlg-onboard" class="full" aria-label="התחלה"><div id="o-body"></div></dialog>
-<script>window.LOCAL_APP = 1; window.APP_BUILD = 2;</script>
+<script>window.LOCAL_APP = 1; window.APP_BUILD = 3;</script>
 <script src="core.js"></script>
 <script>
 'use strict';
@@ -1603,7 +1603,7 @@ $('pf-pages').addEventListener('click', async e => {
   if(h){ const s = new Set(D.config.navHidden || []); s.has(h.dataset.hide) ? s.delete(h.dataset.hide) : s.add(h.dataset.hide); const c = {navHidden: [...s]}; if(s.has(D.config.startScreen)) c.startScreen = HOME_SCR; return saveConfig(c); }
   if(m){ const ids = navButtons().map(b => b.dataset.scr), i = +m.dataset.mv, j = i + +m.dataset.by; [ids[i], ids[j]] = [ids[j], ids[i]]; return saveConfig({navOrder: ids}); }
   if(p === 'sync') return syncNow(true);
-  if(p === 'play'){ unlockAudio(); beep(2); } if(p === 'backup') backupNow(true); if(p === 'share') shareBackup(); if(p === 'restore') restoreBackup(); if(p === 'xbook') exportBook(); if(p === 'xrec') exportRecs(); if(p === 'pdf') exportPdf(); if(p === 'updchk') checkUpdate(true); if(p === 'upd') doUpdate(); if(p === 'apk') openUrl(APK_URL); if(p === 'acc') openUrl(SITE + 'accessibility.html'); if(p === 'terms') openUrl(SITE + 'terms.html'); if(p === 'bug') openUrl('https://github.com/nadavbenmenan/mevashlim-android/issues/new'); if(p === 'all') copyText(SITE, '✓ הקישור לכל המתכונים הועתק'); if(p === 'web') openUrl(SITE);
+  if(p === 'play'){ unlockAudio(); beep(2); } if(p === 'backup') backupNow(true); if(p === 'share') shareBackup(); if(p === 'restore') restoreBackup(); if(p === 'xbook') exportBook(); if(p === 'xrec') exportRecs(); if(p === 'pdf') exportPdf(); if(p === 'updchk') checkUpdate(true); if(p === 'upd') doUpdate(); if(p === 'apk') openUrl(APK_URL); if(p === 'acc') openUrl(SITE + 'accessibility.html'); if(p === 'terms') openUrl(SITE + 'terms.html'); if(p === 'bug') openUrl(SITE + 'accessibility.html#contact'); if(p === 'all') copyText(SITE, '✓ הקישור לכל המתכונים הועתק'); if(p === 'web') openUrl(SITE);
   if(p === 'appinfo') NAlarm.openSettings({what: 'app'}).catch(() => {}); if(p === 'testn') NLN.schedule({notifications: [{id: intId('בדיקה'), title: 'מה מבשלים הערב? 🍲', body: 'ככה נראית תזכורת', channelId: 'evening', smallIcon: 'ic_stat_notify', schedule: {at: new Date(Date.now() + 1000)}}]}).catch(() => {});
 });
 prodWire(pageBox('cart')); for(const k of ['prof', 'recs']) profWire(pageBox(k), () => renderPrefs());
